@@ -1,7 +1,7 @@
 {
   "status": "updated",
   "discovered": 163,
-  "valid": 158,
+  "valid": 157,
   "published": 509,
   "sources": [
     {
@@ -12,7 +12,7 @@
     },
     {
       "source": "KE TV",
-      "pages_scanned": 18,
+      "pages_scanned": 17,
       "channel_candidates": 500,
       "records": 132
     },

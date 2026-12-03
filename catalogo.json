@@ -3052,7 +3052,7 @@
     "category": "TV",
     "source": "KE TV",
     "page": "https://www.ketv.com.br/canal/rede-globo",
-    "stream": "https://live-ber-sp-09-12.video.globo.com/j/eyJhbGciOiJSUzUxMiIsImtpZCI6IjEiLCJ0eXAiOiJKV1QifQ.eyJjb3VudHJ5X2NvZGUiOiJCUiIsImRvbWFpbiI6ImxpdmUtYmVyLXNwLTA5LTEyLnZpZGVvLmdsb2JvLmNvbSIsImV4cCI6MTc5NjE1ODYzMCwiaWF0IjoxNzk2MTM3MDMwLCJpc3MiOiJwbGF5YmFjay1hcGktcHJvZC1nY3AiLCJvd25lciI6IjIwOTE3MWExLTVkMGQtNDE4NS04NTlhLTQ0NWFhZDc3N2UzNCIsInBhdGgiOiIvbGl2ZS9mKGk9MikvZ2xvYm8tc3AxL3BsYXlsaXN0Lm0zdTgifQ.UobKtg6S3UVKs2WJ9ag0zeeBgO0mv5wSDfBL3Yk9uZu9GgsQy4T0r4KyIIH5ubEp73LJ5I-cJ90ZEnrctoqzMyST-mYZMreB4k-COJ8egD-p-7RSaxciUvz-DM5Tyvf7xOejCUwuzTrr2yb1eN8PY8lE6jv3g9AN6SfUqIk_sjZgHZzI-YHmxxaroXAuTi3Fyv5yFmcLBmVBFy1OS_BrVW97zPd6qmP2o16NK6tpbJv4-y8njKegh9fwuQ52h72vChOFRGeubRrfzIf8WGTwbU_Gw76SkNLNaz_74dzDe3KON7oq5DJ1xMMiuGE_KXWGqWwS7_YkVBpA157VysV8UQ/live/f(i=2)/globo-sp1/playlist.m3u8?originpath=/linear/hls/pa/event/7FmqayJxQeWEBgUKPF41iQ/stream/ce91b5a1-7cf3-4af3-8aba-ae0c3f0bbd9c:SCL2/variant/948a9488ed38e10847b10db21d35752d/bandwidth/6577000.m3u8",
+    "stream": "https://live-ber-sp-08-37.video.globo.com/j/eyJhbGciOiJSUzUxMiIsImtpZCI6IjEiLCJ0eXAiOiJKV1QifQ.eyJjb3VudHJ5X2NvZGUiOiJCUiIsImRvbWFpbiI6ImxpdmUtYmVyLXNwLTA4LTM3LnZpZGVvLmdsb2JvLmNvbSIsImV4cCI6MTc5NjI0ODYwNiwiaWF0IjoxNzk2MjI3MDA2LCJpc3MiOiJwbGF5YmFjay1hcGktcHJvZC1nY3AiLCJvd25lciI6IjIwOTE3MWExLTVkMGQtNDE4NS04NTlhLTQ0NWFhZDc3N2UzNCIsInBhdGgiOiIvbGl2ZS9mKGk9MikvZ2xvYm8tc3AxL3BsYXlsaXN0Lm0zdTgifQ.iPZ5TJHfwrrWpczeDFGG_3JzTsNEkv0E2H0gurAe52f4ZEnX6gCjGq15njITb7v97sCOKKqAq3NK-sIqlpGiGih9P-hV61MO0xrEA9WfhCYLsU14J62apsEAQ0AYQHINcaoh8jWLv36AyWjg6PZHMkFeaEWVIHbWXYTs2f29Gm1f3nPHkRGAlBHaQyxkTooaRxxU3wfkCJxK3MO17ozPoPD5aYJrI2z7KQxbwCHcvSxDSHgMtEULk610TgKaRqaeVlnP-ZqHz7V8WyjLuDotJDiYu3x3rLNQa5z1iLSGhu5UCc1y2tq9HizXgmQNSswbUbgQEtyu-_bH_iuIo8OkTw/live/f(i=2)/globo-sp1/playlist.m3u8?originpath=/linear/hls/pa/event/7FmqayJxQeWEBgUKPF41iQ/stream/93dbbac7-f3fd-4737-8da5-9bdd141fa305:SCL2/variant/948a9488ed38e10847b10db21d35752d/bandwidth/6577000.m3u8",
     "stream_type": "hls/mpd"
   },
   {
@@ -3148,7 +3148,7 @@
     "category": "TV",
     "source": "TVAOVIVO.VIP",
     "page": "https://www.tvaovivo.vip/canal/cnn-brasil-youtube",
-    "stream": "https://www.youtube.com/watch?v=iUFr7Z5idmA",
+    "stream": "https://www.youtube.com/watch?v=aKSaxkxGNkw",
     "stream_type": "youtube"
   },
   {
