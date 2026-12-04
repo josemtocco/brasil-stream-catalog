@@ -3148,7 +3148,7 @@
     "category": "TV",
     "source": "TVAOVIVO.VIP",
     "page": "https://www.tvaovivo.vip/canal/cnn-brasil-youtube",
-    "stream": "https://www.youtube.com/watch?v=aKSaxkxGNkw",
+    "stream": "https://www.youtube.com/watch?v=ff6pYFFv7ss",
     "stream_type": "youtube"
   },
   {
@@ -4069,6 +4069,14 @@
     "source": "KE TV",
     "page": "https://www.ketv.com.br/canal/tv-web-sao-luis-canoas-rs",
     "stream": "https://stmv1.samcast.com.br/enei9364/enei9364/playlist.m3u8",
+    "stream_type": "hls/mpd"
+  },
+  {
+    "name": "Boomerang Web Tv — MultiRádio Web TV",
+    "category": "TV",
+    "source": "MultiRádio",
+    "page": "https://multiradio.com.br/webtv/boomerang-web-tv",
+    "stream": "https://srv2.zcast.com.br/redenovelas/redenovelas/playlist.m3u8",
     "stream_type": "hls/mpd"
   }
 ]
