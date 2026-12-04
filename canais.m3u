@@ -47,6 +47,8 @@ https://sbtnews.maissbt.com/3.m3u8
 https://www.youtube.com/watch?v=zcWXboTnous
 #EXTINF:-1 tvg-name="Anime Channel TV ao vivo grátis online | KE TV" group-title="TV",Anime Channel TV ao vivo grátis online | KE TV
 https://stmv2.painelvideocast.com.br/animetv/animetv/chunklist_w488292470.m3u8
+#EXTINF:-1 tvg-name="ANIME TV" group-title="TV",ANIME TV
+https://stmv2.srvif.com/channel2/channel2/playlist.m3u8
 #EXTINF:-1 tvg-name="AO VIVO: Bulgária e Turquia: o encontro entre Oriente e Ocidente | CNN Viagem &amp; Gastronomia — CNN Brasil" group-title="TV",AO VIVO: Bulgária e Turquia: o encontro entre Oriente e Ocidente | CNN Viagem &amp; Gastronomia — CNN Brasil
 https://www.youtube.com/watch?v=JFcNDl1ZSoU
 #EXTINF:-1 tvg-name="AO VIVO: CNN Eleições: A Hora do Voto 2 - 04/10/2026 — CNN Brasil" group-title="TV",AO VIVO: CNN Eleições: A Hora do Voto 2 - 04/10/2026 — CNN Brasil
@@ -68,17 +70,21 @@ https://amg01602-amg01602c3-canelatv-international-8324.playouts.now.amagi.tv/pl
 #EXTINF:-1 tvg-name="Azteca Deportes Liga MX, Seleção Mexicana, boxe e NFL com a equipe esportiva da TV Azteca Ao vivo Esportes Futebol Espanhol ao vivo grátis online | KE TV" group-title="TV",Azteca Deportes Liga MX, Seleção Mexicana, boxe e NFL com a equipe esportiva da TV Azteca Ao vivo Esportes Futebol Espanhol ao vivo grátis online | KE TV
 https://azt-mun.otteravision.com/azt/mun/mun_1080p.m3u8
 #EXTINF:-1 tvg-name="AZTECA INTERNACIONAL" group-title="TV",AZTECA INTERNACIONAL
-https://azt-mun.otteravision.com/azt/mun/mun_1080p.m3u8
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=5397
 #EXTINF:-1 tvg-name="AZTECA UNO" group-title="TV",AZTECA UNO
 https://azt-oo.otteravision.com/out/v1/da53d7d388be437e92bf8f464018eb48/index.m3u8
 #EXTINF:-1 tvg-name="Band ao vivo grátis online | KE TV" group-title="TV",Band ao vivo grátis online | KE TV
 https://vipwaytvcdn.multtv.tv.br:5444/TVThathi_Band/720p/index.m3u8
+#EXTINF:-1 tvg-name="BAND NEWS FM" group-title="TV",BAND NEWS FM
+https://amg29547-amg29547c2-amgplt0728.playout.now3.amagi.tv/bndnws-std-cc/1080p-cc/index.m3u8
 #EXTINF:-1 tvg-name="BAND NEWS | AM Canais" group-title="TV",BAND NEWS | AM Canais
 https://sbtnews.maissbt.com/3.m3u8
 #EXTINF:-1 tvg-name="Band RS ao vivo grátis online | KE TV" group-title="TV",Band RS ao vivo grátis online | KE TV
 https://hqf6tcxuhk.singularcdn.net.br/live/01995331-340e-7730-9dc8-ddcbf32b45a1/s1/playlist-720p.m3u8?sjwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImVjNmUyMGQyLTliY2YtNGNjNi1iMjAxLWZkYjgzZDhmNTI2MSIsImlzcyI6IlNwYWxsYSIsImlhdCI6MTc4NjI5OTE0MCwibmJmIjoxNzg2Mjk5MTQwLCJleHAiOjE3ODg4OTExNDAsInVyaV9zdWIiOiIvMDE5OTUzMzEtMzQwZS03NzMwLTlkYzgtZGRjYmYzMmI0NWExLyIsInVpZCI6ImVjNmUyMGQyLTliY2YtNGNjNi1iMjAxLWZkYjgzZDhmNTI2MSIsImJleSI6ZmFsc2UsImlpcCI6ZmFsc2UsImRwciI6ZmFsc2V9.KKNHyOhQd2P9cJeC0C1-f-Ls5oNRX5yJpREZMspUznE&uid=ec6e20d2-9bcf-4cc6-b201-fdb83d8f5261
 #EXTINF:-1 tvg-name="Band RS | AM Canais" group-title="TV",Band RS | AM Canais
 https://sbtnews.maissbt.com/3.m3u8
+#EXTINF:-1 tvg-name="BAND-RBATV de Belém/PA" group-title="TV",BAND-RBATV de Belém/PA
+https://5cf4a2c2512a2.streamlock.net/rbatv/rbatv/playlist.m3u8
 #EXTINF:-1 tvg-name="Barça TV ao vivo grátis online | KE TV" group-title="TV",Barça TV ao vivo grátis online | KE TV
 https://amg17560-fcb-amg17560c1-rakuten-uk-4891.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg17560-fcbarcelona-topbarcaenglish-rakutenuk/cb543e1e7b6c678e9dd43662cef340a3f9591fde1d6988693eb5518975d1073edce2a59caa08ff16388f1ede7f0a66413a3e951fda77118fd87eb141453c5728cfffe729a2c05616b7db083429b56a062a866a68ac39437ed0e21f48a238b6720a5aa82a66443d80b846ac7356db80148b61299bce8c37683f03409a5e5afba358b1ebe35a4cd13ff3b71d55c77a46e19f43c8821da689865b9a5ed370f847ccc6f588d613d78ff3de986d935c83e5911ce3e25ba18b3b94c89b73309003502c7c66c7d35d7ad35efc2a7053edebc3ff44f216dc8026801a4ad3e03cfde542fc5809caa8a16ca5bfb5de504536e4c0542104a1e8b085b9415b2cba49c39bbf404ce39f277948895dd9372737da9d9953eca664a46e5d603fb84a98b97192bb7f30a4c810c73bbd28cfd5fd9b3c0d7d620b3db65cb79662e1e4bc12a7e31c3b554148acd5008ad69916076b41828f49c753358d9bdad3915e608a571254be34821b1d3a987d2c5df53df59f0b698b0d03917a68a80f7bd314bcf007dd93f6c94a7bb9d7cc47bf48eab601ddbf428a652e560fb6bd7d0a11022d9ebe285d704ac243e5c1c3ae225a57a2a49b8cb5395230301956039cf1a721cbfca7072956900368300e537df023d966d80c4c7a5eea16c1a30471c54b611aefa93b524d7fd4af958494ddde4ba575b19aaed94ef9fcfe0855669f0ae627872e54985d0c6be4daa6a4/53/1920x1080_5129264/index.m3u8
 #EXTINF:-1 tvg-name="Bem Melhor ao vivo grátis online | KE TV" group-title="TV",Bem Melhor ao vivo grátis online | KE TV
@@ -123,6 +129,8 @@ https://www.youtube.com/watch?v=Xm_rbBlzX70
 https://cng-cngt.otteravision.com/cng/cngt/cngt_720.m3u8
 #EXTINF:-1 tvg-name="Canal Gov ao vivo grátis online | KE TV" group-title="TV",Canal Gov ao vivo grátis online | KE TV
 https://canalgov-stream.ebc.com.br/GOV-avc1_1800000=10000.m3u8
+#EXTINF:-1 tvg-name="CANAL SAÚDE" group-title="TV",CANAL SAÚDE
+https://eitv7.cdn.broadpeak.io/account351-i1495/event/canalsaude/format720p.m3u8
 #EXTINF:-1 tvg-name="CANELA CLÁSICOS" group-title="TV",CANELA CLÁSICOS
 https://amg00658-amg00658c9-canelatv-international-7219.playouts.now.amagi.tv/1080p/index.m3u8
 #EXTINF:-1 tvg-name="CANELA KIDS" group-title="TV",CANELA KIDS
@@ -168,11 +176,11 @@ https://video04.logicahost.com.br/cloudingtv/cloudingtv/playlist.m3u8
 #EXTINF:-1 tvg-name="CnAr Desportes Futebol sul-americano, automobilismo, lutas e mais esportes com sotaque argentino ao vivo grátis online | KE TV" group-title="TV",CnAr Desportes Futebol sul-americano, automobilismo, lutas e mais esportes com sotaque argentino ao vivo grátis online | KE TV
 https://stmv6.voxtvhd.com.br/cnardeportes/cnardeportes/playlist.m3u8
 #EXTINF:-1 tvg-name="CNN" group-title="TV",CNN
-https://amg01391-sbtinfast-amg01391c4-lg-br-4597.playouts.now.amagi.tv/playlist/amg01391-addigital-cnnbrasil-lgbr/playlist.m3u8
+https://n18syndication.akamaized.net/bpk-tv/CNN_News18_NW18_MOB/output01/CNN_News18_NW18_MOB-audio_98835_hin=98800-video=2293600.m3u8
 #EXTINF:-1 tvg-name="CNN Brasil ao vivo grátis online | KE TV" group-title="TV",CNN Brasil ao vivo grátis online | KE TV
 https://amg01391-sbtinfast-amg01391c4-lg-br-4597.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg01391-addigital-cnnbrasil-lgbr/cb573e1e7b6c608d84c83f60cef24282967b3dcb0e6c886470af4a9765d97800dbe8ae84ae5b910c4c9e1fc061017d360439cd1dd56c49c1da63b820743c4b21fdcde00080dd0d0cb1df11292ca36265299a7369cc350f7bd2ec5a2f803ebe764c53cb017c593f88f258a8744cc59e0a957f39e8fc8b307b24455a9c5a43e6a64ed6abb64244dd6ebfb102488b2f57f38117ced415e9d48746cf128627ec159cc4f196da11d7d28c32f85ee7360d5b762e988421a12e3cdcabf2e3842f1052243c67a4c5b1ec4f268f4b3124929df89e15319753eb5fec5338ae14900fa53d8f79a30aa69b3ec8577e6c23335083d15a7332acedaf99b9415b2cba49c39bbf404ce39f277948895dd9372737da9aa171d49445c6e671c2dc036c70de7d9c9094e523964cde88487292e054d24c634366160b855ceda96cd416ed79bdc21c1bfb2c2eb0b75ade8fd552312d1ac8d01e9c2412b7df8494cc4e15fe204a0aa630821b3265c2623827a535afce752ca8361a89300afe5a1e8956b3ed7fa2e988b346739ef6f36fd323afb903d9f3428e683f520dfab20f57574370d5a137586237930bb49d9aa1440806ede5c4b195006f496a4112298fe5a821cedc8e7953468f0354151e7a209f0ad266c81309517ebb79fd984925d5487157a9cd5670536f84c7a28e81c2b82d9876d0ddf22a203d4d19d31601216b93fbcd6ef4364f716d4ec2684046ae0c4e4dfa9faab4c0d78eaf7b923c8c04fe968932a6a54d2d6641655a4e274dd8/197/1920x1080_7582265/index.m3u8
 #EXTINF:-1 tvg-name="CNN Brasil ao vivo no YouTube: onde assistir · TVAOVIVO.VIP" group-title="TV",CNN Brasil ao vivo no YouTube: onde assistir · TVAOVIVO.VIP
-https://www.youtube.com/watch?v=ff6pYFFv7ss
+https://www.youtube.com/watch?v=k8jJWOcGI3E
 #EXTINF:-1 tvg-name="CNN Portugal ao vivo grátis online | KE TV" group-title="TV",CNN Portugal ao vivo grátis online | KE TV
 https://video-auth1.iol.pt/live_cnn/live_cnn/edge_servers/cnn-720p/chunks.m3u8?nimblesessionid=1535712047&wmsAuthSign=c2VydmVyX3RpbWU9OS8yMy8yMDI2IDEyOjE2OjAgUE0maGFzaF92YWx1ZT1HbGJpdDAzejluek9qUEwzcmdYQmx3PT0mdmFsaWRtaW51dGVzPTE0NDAmaWQ9MDZiZDkwODEtNGE5Ny00MjJhLWI3MTEtMzZhZTkxZDliMjll
 #EXTINF:-1 tvg-name="CNN | AM Canais" group-title="TV",CNN | AM Canais
@@ -184,7 +192,7 @@ https://stmv2.srvif.com/gafeab/gafeab/playlist.m3u8
 #EXTINF:-1 tvg-name="ConecTV Brasil ao vivo grátis online | KE TV" group-title="TV",ConecTV Brasil ao vivo grátis online | KE TV
 https://stream01.msolutionbrasil.com.br/hls/conectv/live.m3u8
 #EXTINF:-1 tvg-name="Corazón" group-title="TV",Corazón
-https://azt-cz-cnm.otteravision.com/azt/cz/cz_720p_high.m3u8
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=5399
 #EXTINF:-1 tvg-name="cultura | AM Canais" group-title="TV",cultura | AM Canais
 https://sbtnews.maissbt.com/3.m3u8
 #EXTINF:-1 tvg-name="CULTURA-APERIPE TV (SE)" group-title="TV",CULTURA-APERIPE TV (SE)
@@ -216,7 +224,7 @@ https://a.cdni.live/radioesporte/radioesporte/playlist.m3u8
 #EXTINF:-1 tvg-name="Esportes | AM Canais" group-title="TV",Esportes | AM Canais
 https://ogc-nsprt-tcl-roku-syndication.otteravision.com/ogc/nsprt/nsprt_720p.m3u8
 #EXTINF:-1 tvg-name="EURO NEWS" group-title="TV",EURO NEWS
-https://da2884db.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UGxleF9FdXJvbmV3c0VuZ2xpc2hfSExT/playlist.m3u8
+https://www.youtube.com/watch?v=XuZAl-ZPEcA
 #EXTINF:-1 tvg-name="Euronews PT ao vivo grátis online | KE TV" group-title="TV",Euronews PT ao vivo grátis online | KE TV
 https://598c4b93.wurl.com/manifest/f36d25e7e52f1ba8d7e56eb859c636563214f541/UGxleF9FdXJvbmV3c1BvcnR1Z3Vlc19ITFM/9fa58b85-bcd6-475b-b6d8-7af97c72cba6/5.m3u8
 #EXTINF:-1 tvg-name="Extrema Kids TV ao vivo grátis online | KE TV" group-title="TV",Extrema Kids TV ao vivo grátis online | KE TV
@@ -238,7 +246,7 @@ https://www.youtube.com/watch?v=Y-IlMeCCtIg
 #EXTINF:-1 tvg-name="Free Fire Esports Brasil ao vivo no YouTube: onde assistir · TVAOVIVO.VIP" group-title="TV",Free Fire Esports Brasil ao vivo no YouTube: onde assistir · TVAOVIVO.VIP
 https://www.youtube.com/watch?v=W-Vs7N9U1Xg
 #EXTINF:-1 tvg-name="Free TV Drama" group-title="TV",Free TV Drama
-https://cc-hqw8u5r1nshjc.akamaized.net/scheduler/scheduleMaster/352/variant/22099961.m3u8
+https://amg01024-olympusat-cinereallatam-ono-ad-z5.amagi.tv/1080p-cc/index.m3u8
 #EXTINF:-1 tvg-name="FUEL TV" group-title="TV",FUEL TV
 https://amg01074-fueltv-fueltvbr-samsungbr-s1bib.amagi.tv/playlist/amg01074-fueltv-fueltvbr-samsungbr/playlist.m3u8
 #EXTINF:-1 tvg-name="FUEL TV Brasil ao vivo grátis online | KE TV" group-title="TV",FUEL TV Brasil ao vivo grátis online | KE TV
@@ -290,7 +298,7 @@ https://amg27604-amg27604c1-amgplt0165.playout.now3.amagi.tv/playlist/amg27604-a
 #EXTINF:-1 tvg-name="IRAN TV" group-title="TV",IRAN TV
 https://live.playstop.me/1816184091/index.m3u8
 #EXTINF:-1 tvg-name="ISTV" group-title="TV",ISTV
-https://video10.logicahost.com.br/redeistv/redeistv/playlist.m3u8
+https://video08.logicahost.com.br/istvnacional/srt.stream/playlist.m3u8
 #EXTINF:-1 tvg-name="ISTV ao vivo grátis online | KE TV" group-title="TV",ISTV ao vivo grátis online | KE TV
 https://video10.logicahost.com.br/redeistv/redeistv/main_stream.m3u8
 #EXTINF:-1 tvg-name="ISTV | AM Canais" group-title="TV",ISTV | AM Canais
@@ -346,7 +354,7 @@ https://mbit1.worldcast.tv/dancetelevisionnine/stream_0.m3u8
 #EXTINF:-1 tvg-name="Metrópoles Esportes ao vivo grátis online | KE TV" group-title="TV",Metrópoles Esportes ao vivo grátis online | KE TV
 https://www.youtube.com/watch?v=_9qqsuhw6Ao
 #EXTINF:-1 tvg-name="MIAMI TV" group-title="TV",MIAMI TV
-https://59ec5453559f0.streamlock.net/JennyLive/_definst_/JennyLive/chunklist_w299580360.m3u8
+https://59ec5453559f0.streamlock.net/miamitv/smil:WEB4141/playlist.m3u8
 #EXTINF:-1 tvg-name="MIAMI TV LATINO" group-title="TV",MIAMI TV LATINO
 https://59ec5453559f0.streamlock.net/Latino/smil:WEB4141/playlist.m3u8
 #EXTINF:-1 tvg-name="MIAMI VICE ao vivo grátis online | KE TV" group-title="TV",MIAMI VICE ao vivo grátis online | KE TV
@@ -359,6 +367,8 @@ https://mvg-mv-es.otteravision.com/mvg/mv_es/mv_es_1080p.m3u8
 https://amg00353-amg00353c29-plex-us-3205.playouts.now.amagi.tv/playlist/amg00353-lionsgatetvfast-moviespherebrazil-plexus/playlist.m3u8
 #EXTINF:-1 tvg-name="Mr Bean ao vivo grátis online | KE TV" group-title="TV",Mr Bean ao vivo grátis online | KE TV
 https://amg00627-banijay-amg00627c35-plex-us-4257.playouts.now.amagi.tv/1080p-cc-pt/index.m3u8
+#EXTINF:-1 tvg-name="MR.BEAN" group-title="TV",MR.BEAN
+https://amg00627-banijay-amg00627c48-plex-us-8097.playouts.now.amagi.tv/playlist1080-p.m3u8
 #EXTINF:-1 tvg-name="MSTV PLAY — MultiRádio Web TV" group-title="TV",MSTV PLAY — MultiRádio Web TV
 https://stmv3.liveplushd.com.br/mstvweb/mstvweb/playlist.m3u8
 #EXTINF:-1 tvg-name="MULTIRÁDIO | Rádios e Web TVs" group-title="TV",MULTIRÁDIO | Rádios e Web TVs
@@ -392,7 +402,7 @@ https://stmv2.srvif.com/nicktoons/nicktoons/playlist.m3u8
 #EXTINF:-1 tvg-name="Notícias | AM Canais" group-title="TV",Notícias | AM Canais
 https://sbtnews.maissbt.com/3.m3u8
 #EXTINF:-1 tvg-name="NOVA PLAY" group-title="TV",NOVA PLAY
-https://stmv2.painelvideocast.com.br/movies1/movies1/playlist.m3u8
+https://stmv1.srvstm.com/abc7891/abc7891/playlist.m3u8
 #EXTINF:-1 tvg-name="Nova92 Caratinga — MultiRádio Web TV" group-title="TV",Nova92 Caratinga — MultiRádio Web TV
 https://stmv3.srvsh.com.br/heliononato9350/heliononato9350/playlist.m3u8
 #EXTINF:-1 tvg-name="Novelas Turcas" group-title="TV",Novelas Turcas
@@ -412,7 +422,7 @@ https://stmv8.samcast.com.br/carlos6664/carlos6664/playlist.m3u8
 #EXTINF:-1 tvg-name="Paulistão TV ao vivo grátis online | KE TV" group-title="TV",Paulistão TV ao vivo grátis online | KE TV
 https://www.youtube.com/watch?v=9BJrPhR9CoA
 #EXTINF:-1 tvg-name="PELIMEX" group-title="TV",PELIMEX
-https://amg00658-amg00658c95-canelatv-international-6696.playouts.now.amagi.tv/playlist.m3u8
+https://amg00658-amg00658c95-canelatv-international-6696.playouts.now.amagi.tv/playlist/amg00658-canelamediafast-pelimexta-canelatvinternational/playlist.m3u8
 #EXTINF:-1 tvg-name="Petlovers TV ao vivo grátis online | KE TV" group-title="TV",Petlovers TV ao vivo grátis online | KE TV
 https://video04.logicahost.com.br/petloverstv/petloverstv/playlist.m3u8
 #EXTINF:-1 tvg-name="Pica Pau ao vivo grátis online | KE TV" group-title="TV",Pica Pau ao vivo grátis online | KE TV
@@ -455,6 +465,8 @@ https://video01.logicahost.com.br/rbtwtv/rbtwtv/playlist.m3u8
 https://rcntv-rcnmas-1-us.plex.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-name="Real Madrid TV ao vivo grátis online | KE TV" group-title="TV",Real Madrid TV ao vivo grátis online | KE TV
 https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/bitrate_3.m3u8
+#EXTINF:-1 tvg-name="RECORD - TV Amplitude Juína/MT" group-title="TV",RECORD - TV Amplitude Juína/MT
+https://cdn.jmvstream.com/w/LVW-10841/LVW10841_mT77z9o2cP/playlist.m3u8
 #EXTINF:-1 tvg-name="RECORD NEWS" group-title="TV",RECORD NEWS
 https://run-rnw-rn.otteravision.com/rnw/rn/rnw_rn_720p_high.m3u8
 #EXTINF:-1 tvg-name="Record News ao vivo grátis online | KE TV" group-title="TV",Record News ao vivo grátis online | KE TV
@@ -470,7 +482,7 @@ https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_6660.m3u8
 #EXTINF:-1 tvg-name="Rede Alfa ao vivo grátis online | KE TV" group-title="TV",Rede Alfa ao vivo grátis online | KE TV
 https://stmv1.voxtvhd.com.br/7070/7070/playlist.m3u8
 #EXTINF:-1 tvg-name="REDE BRASIL" group-title="TV",REDE BRASIL
-https://redebrasil.nuvemplay.live/hls/stream.m3u8
+https://video09.logicahost.com.br/redebrasiloficial/redebrasiloficial/playlist.m3u8
 #EXTINF:-1 tvg-name="Rede Brasil ao vivo grátis online | KE TV" group-title="TV",Rede Brasil ao vivo grátis online | KE TV
 https://video09.logicahost.com.br/redebrasiloficial/redebrasiloficial/playlist.m3u8
 #EXTINF:-1 tvg-name="REDE BRASIL DE COMUNICAÇÃO ao vivo grátis online | KE TV" group-title="TV",REDE BRASIL DE COMUNICAÇÃO ao vivo grátis online | KE TV
@@ -615,6 +627,8 @@ https://run-rt-br.otteravision.com/run/rt_br/rt_br_720p_high.m3u8
 https://run-rt-uh.otteravision.com/run/rt_uh/rt_uh_720.m3u8
 #EXTINF:-1 tvg-name="RUNTIME TV:AÇÃO" group-title="TV",RUNTIME TV:AÇÃO
 https://run-rt-ra.otteravision.com/run/rt_ra/rt_ra_720.m3u8
+#EXTINF:-1 tvg-name="RÁDIO BANDEIRANTES-SP" group-title="TV",RÁDIO BANDEIRANTES-SP
+https://amg29547-amg29547c3-amgplt0026.playout.now3.amagi.tv/bandnews-redbnd/1080p-cc/index.m3u8
 #EXTINF:-1 tvg-name="Rádio e Tv Explosãofm — MultiRádio Web TV" group-title="TV",Rádio e Tv Explosãofm — MultiRádio Web TV
 https://stmv1.liveplushd.com.br/tvexplosaofm/tvexplosaofm/playlist.m3u8
 #EXTINF:-1 tvg-name="SBC ao vivo — filmes, séries e variedades online ao vivo grátis online | KE TV" group-title="TV",SBC ao vivo — filmes, séries e variedades online ao vivo grátis online | KE TV
@@ -728,7 +742,7 @@ https://www.youtube.com/watch?v=PpMnDsFUcw4
 #EXTINF:-1 tvg-name="TNT Sports Brasil | AM Canais" group-title="TV",TNT Sports Brasil | AM Canais
 https://sbtnews.maissbt.com/3.m3u8
 #EXTINF:-1 tvg-name="TODO CINE" group-title="TV",TODO CINE
-https://aegis-cloudfront-1.tubi.video/be9224ff-0bff-440d-aa84-40afcb2150b5/playlist.m3u8
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=4565
 #EXTINF:-1 tvg-name="Tom e Jerry ao vivo grátis online | KE TV" group-title="TV",Tom e Jerry ao vivo grátis online | KE TV
 https://www.youtube.com/watch?v=40_qnf_K3FU
 #EXTINF:-1 tvg-name="Toon Goggles" group-title="TV",Toon Goggles
@@ -783,6 +797,8 @@ https://video09.logicahost.com.br/tvcaravelas/tvcaravelas/chunklist_w267220577.m
 https://stmv7.samcast.com.br/eduardo6272/eduardo6272/playlist.m3u8
 #EXTINF:-1 tvg-name="TV Channel Network ao vivo grátis online | KE TV" group-title="TV",TV Channel Network ao vivo grátis online | KE TV
 https://tvchannel.tvr.ovh/video28392/video28392/chunklist_w865876118.m3u8
+#EXTINF:-1 tvg-name="TV Cidade Verde (SBT PI)" group-title="TV",TV Cidade Verde (SBT PI)
+https://stmv1.transmissaodigital.com/cidadeverdenovo/cidadeverdenovo/playlist.m3u8
 #EXTINF:-1 tvg-name="Tv cidade verde Cuiabá ao vivo grátis online | KE TV" group-title="TV",Tv cidade verde Cuiabá ao vivo grátis online | KE TV
 https://televisaocidadeverde.brasilstream.com.br/hls/televisaocidadeverde/index.m3u8
 #EXTINF:-1 tvg-name="TV Clube RN ao vivo grátis online | KE TV" group-title="TV",TV Clube RN ao vivo grátis online | KE TV
@@ -846,7 +862,7 @@ https://stmv1.samcast.com.br/eroaldo15634/eroaldo15634/playlist.m3u8
 #EXTINF:-1 tvg-name="TV JESUS CRISTO PARA AS NAÇÕES" group-title="TV",TV JESUS CRISTO PARA AS NAÇÕES
 https://stmv4.voxtvhd.com.br/apostoloroberto/apostoloroberto/playlist.m3u8
 #EXTINF:-1 tvg-name="TV JOVEM PAN" group-title="TV",TV JOVEM PAN
-https://amg01391-amg01391c3-tcl-spain-5038.playouts.now.amagi.tv/playlist1080-p.m3u8
+https://alanza.iptv2022.com/sh/Jovem_Pan_News/index.m3u8
 #EXTINF:-1 tvg-name="TV Jovem Pan News ao vivo grátis online | KE TV" group-title="TV",TV Jovem Pan News ao vivo grátis online | KE TV
 https://amg01391-amg01391c3-tcl-spain-5038.playouts.now.amagi.tv/playlist1080-p.m3u8
 #EXTINF:-1 tvg-name="TV Jovem Total — MultiRádio Web TV" group-title="TV",TV Jovem Total — MultiRádio Web TV
@@ -978,7 +994,7 @@ https://video01.brascast.com/rogerio7271/rogerio7271/playlist.m3u8
 #EXTINF:-1 tvg-name="Vivax Tv | AM Canais" group-title="TV",Vivax Tv | AM Canais
 https://sbtnews.maissbt.com/3.m3u8
 #EXTINF:-1 tvg-name="VIVE KANAL D DRAMA" group-title="TV",VIVE KANAL D DRAMA
-https://amg01602-amg01602c2-canelatv-international-5561.playouts.now.amagi.tv/1080p-cc/index.m3u8
+https://amg01602-themahqfrance-vivekanalddrama-runtimeusa-k7wf8.amagi.tv/playlist/amg01602-themahqfrance-vivekanalddrama-runtimeusa/playlist.m3u8
 #EXTINF:-1 tvg-name="VoxTV ao vivo grátis online | KE TV" group-title="TV",VoxTV ao vivo grátis online | KE TV
 https://stmv1.samcast.com.br/voxtv/voxtv/playlist.m3u8
 #EXTINF:-1 tvg-name="VRT CHANNEL" group-title="TV",VRT CHANNEL

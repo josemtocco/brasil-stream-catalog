@@ -1884,8 +1884,8 @@
     "category": "TV",
     "source": "IPGO Web TV",
     "page": "https://ipgotv.net.br/tv/tvext/euronews/",
-    "stream": "https://da2884db.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UGxleF9FdXJvbmV3c0VuZ2xpc2hfSExT/playlist.m3u8",
-    "stream_type": "hls/mpd"
+    "stream": "https://www.youtube.com/watch?v=XuZAl-ZPEcA",
+    "stream_type": "youtube"
   },
   {
     "name": "TV CEI",
@@ -2028,7 +2028,7 @@
     "category": "TV",
     "source": "IPGO Web TV",
     "page": "https://ipgotv.net.br/tv/tvext/todo_cine/",
-    "stream": "https://aegis-cloudfront-1.tubi.video/be9224ff-0bff-440d-aa84-40afcb2150b5/playlist.m3u8",
+    "stream": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=4565",
     "stream_type": "hls/mpd"
   },
   {
@@ -2140,7 +2140,7 @@
     "category": "TV",
     "source": "IPGO Web TV",
     "page": "https://ipgotv.net.br/tv/tvext/istv/",
-    "stream": "https://video10.logicahost.com.br/redeistv/redeistv/playlist.m3u8",
+    "stream": "https://video08.logicahost.com.br/istvnacional/srt.stream/playlist.m3u8",
     "stream_type": "hls/mpd"
   },
   {
@@ -2412,7 +2412,7 @@
     "category": "TV",
     "source": "IPGO Web TV",
     "page": "https://ipgotv.net.br/tv/tvext2/player.php?id=3",
-    "stream": "https://stmv2.painelvideocast.com.br/movies1/movies1/playlist.m3u8",
+    "stream": "https://stmv1.srvstm.com/abc7891/abc7891/playlist.m3u8",
     "stream_type": "hls/mpd"
   },
   {
@@ -2444,7 +2444,7 @@
     "category": "TV",
     "source": "IPGO Web TV",
     "page": "https://ipgotv.net.br/tv/tvext/miami-tv/",
-    "stream": "https://59ec5453559f0.streamlock.net/JennyLive/_definst_/JennyLive/chunklist_w299580360.m3u8",
+    "stream": "https://59ec5453559f0.streamlock.net/miamitv/smil:WEB4141/playlist.m3u8",
     "stream_type": "hls/mpd"
   },
   {
@@ -2556,7 +2556,7 @@
     "category": "TV",
     "source": "IPGO Web TV",
     "page": "https://ipgotv.net.br/tv/tvext/azteca_internacional/",
-    "stream": "https://azt-mun.otteravision.com/azt/mun/mun_1080p.m3u8",
+    "stream": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=5397",
     "stream_type": "hls/mpd"
   },
   {
@@ -2764,7 +2764,7 @@
     "category": "TV",
     "source": "IPGO Web TV",
     "page": "https://ipgotv.net.br/tv/tvext/cnnbr/",
-    "stream": "https://amg01391-sbtinfast-amg01391c4-lg-br-4597.playouts.now.amagi.tv/playlist/amg01391-addigital-cnnbrasil-lgbr/playlist.m3u8",
+    "stream": "https://n18syndication.akamaized.net/bpk-tv/CNN_News18_NW18_MOB/output01/CNN_News18_NW18_MOB-audio_98835_hin=98800-video=2293600.m3u8",
     "stream_type": "hls/mpd"
   },
   {
@@ -2772,7 +2772,7 @@
     "category": "TV",
     "source": "IPGO Web TV",
     "page": "https://ipgotv.net.br/tv/tvext/tv-jovem-pan/",
-    "stream": "https://amg01391-amg01391c3-tcl-spain-5038.playouts.now.amagi.tv/playlist1080-p.m3u8",
+    "stream": "https://alanza.iptv2022.com/sh/Jovem_Pan_News/index.m3u8",
     "stream_type": "hls/mpd"
   },
   {
@@ -2796,7 +2796,7 @@
     "category": "TV",
     "source": "IPGO Web TV",
     "page": "https://ipgotv.net.br/tv/tvext/corazon",
-    "stream": "https://azt-cz-cnm.otteravision.com/azt/cz/cz_720p_high.m3u8",
+    "stream": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=5399",
     "stream_type": "hls/mpd"
   },
   {
@@ -2812,7 +2812,7 @@
     "category": "TV",
     "source": "IPGO Web TV",
     "page": "https://ipgotv.net.br/tv/tvext/vive-kanal-d-drama",
-    "stream": "https://amg01602-amg01602c2-canelatv-international-5561.playouts.now.amagi.tv/1080p-cc/index.m3u8",
+    "stream": "https://amg01602-themahqfrance-vivekanalddrama-runtimeusa-k7wf8.amagi.tv/playlist/amg01602-themahqfrance-vivekanalddrama-runtimeusa/playlist.m3u8",
     "stream_type": "hls/mpd"
   },
   {
@@ -2948,7 +2948,7 @@
     "category": "TV",
     "source": "IPGO Web TV",
     "page": "https://ipgotv.net.br/tv/tvext/rb-tv/",
-    "stream": "https://redebrasil.nuvemplay.live/hls/stream.m3u8",
+    "stream": "https://video09.logicahost.com.br/redebrasiloficial/redebrasiloficial/playlist.m3u8",
     "stream_type": "hls/mpd"
   },
   {
@@ -2996,7 +2996,7 @@
     "category": "TV",
     "source": "IPGO Web TV",
     "page": "https://ipgotv.net.br/tv/tvext/free-tv/drama/",
-    "stream": "https://cc-hqw8u5r1nshjc.akamaized.net/scheduler/scheduleMaster/352/variant/22099961.m3u8",
+    "stream": "https://amg01024-olympusat-cinereallatam-ono-ad-z5.amagi.tv/1080p-cc/index.m3u8",
     "stream_type": "hls/mpd"
   },
   {
@@ -3036,7 +3036,7 @@
     "category": "TV",
     "source": "IPGO Web TV",
     "page": "https://ipgotv.net.br/tv/tvext/pelimex",
-    "stream": "https://amg00658-amg00658c95-canelatv-international-6696.playouts.now.amagi.tv/playlist.m3u8",
+    "stream": "https://amg00658-amg00658c95-canelatv-international-6696.playouts.now.amagi.tv/playlist/amg00658-canelamediafast-pelimexta-canelatvinternational/playlist.m3u8",
     "stream_type": "hls/mpd"
   },
   {
@@ -3148,7 +3148,7 @@
     "category": "TV",
     "source": "TVAOVIVO.VIP",
     "page": "https://www.tvaovivo.vip/canal/cnn-brasil-youtube",
-    "stream": "https://www.youtube.com/watch?v=ff6pYFFv7ss",
+    "stream": "https://www.youtube.com/watch?v=k8jJWOcGI3E",
     "stream_type": "youtube"
   },
   {
@@ -4077,6 +4077,70 @@
     "source": "MultiRádio",
     "page": "https://multiradio.com.br/webtv/boomerang-web-tv",
     "stream": "https://srv2.zcast.com.br/redenovelas/redenovelas/playlist.m3u8",
+    "stream_type": "hls/mpd"
+  },
+  {
+    "name": "MR.BEAN",
+    "category": "TV",
+    "source": "IPGO Web TV",
+    "page": "https://ipgotv.net.br/canaisext/canais1/player.php?id=Di547mt2",
+    "stream": "https://amg00627-banijay-amg00627c48-plex-us-8097.playouts.now.amagi.tv/playlist1080-p.m3u8",
+    "stream_type": "hls/mpd"
+  },
+  {
+    "name": "ANIME TV",
+    "category": "TV",
+    "source": "IPGO Web TV",
+    "page": "https://ipgotv.net.br/videostream2/canais/player.php?id=Qw6DqNUZ",
+    "stream": "https://stmv2.srvif.com/channel2/channel2/playlist.m3u8",
+    "stream_type": "hls/mpd"
+  },
+  {
+    "name": "RÁDIO BANDEIRANTES-SP",
+    "category": "TV",
+    "source": "IPGO Web TV",
+    "page": "https://ipgotv.net.br/videostream2/canais/player.php?id=vQZhJyow",
+    "stream": "https://amg29547-amg29547c3-amgplt0026.playout.now3.amagi.tv/bandnews-redbnd/1080p-cc/index.m3u8",
+    "stream_type": "hls/mpd"
+  },
+  {
+    "name": "BAND NEWS FM",
+    "category": "TV",
+    "source": "IPGO Web TV",
+    "page": "https://ipgotv.net.br/videostream2/canais/player.php?id=YSePx3gN",
+    "stream": "https://amg29547-amg29547c2-amgplt0728.playout.now3.amagi.tv/bndnws-std-cc/1080p-cc/index.m3u8",
+    "stream_type": "hls/mpd"
+  },
+  {
+    "name": "RECORD - TV Amplitude Juína/MT",
+    "category": "TV",
+    "source": "IPGO Web TV",
+    "page": "https://ipgotv.net.br/tv/tvext/rectv/",
+    "stream": "https://cdn.jmvstream.com/w/LVW-10841/LVW10841_mT77z9o2cP/playlist.m3u8",
+    "stream_type": "hls/mpd"
+  },
+  {
+    "name": "CANAL SAÚDE",
+    "category": "TV",
+    "source": "IPGO Web TV",
+    "page": "https://ipgotv.net.br/tv/tvext/canal-saude",
+    "stream": "https://eitv7.cdn.broadpeak.io/account351-i1495/event/canalsaude/format720p.m3u8",
+    "stream_type": "hls/mpd"
+  },
+  {
+    "name": "TV Cidade Verde (SBT PI)",
+    "category": "TV",
+    "source": "IPGO Web TV",
+    "page": "https://ipgotv.net.br/tv/tvext/sbt-tv-cidade-verde/",
+    "stream": "https://stmv1.transmissaodigital.com/cidadeverdenovo/cidadeverdenovo/playlist.m3u8",
+    "stream_type": "hls/mpd"
+  },
+  {
+    "name": "BAND-RBATV de Belém/PA",
+    "category": "TV",
+    "source": "IPGO Web TV",
+    "page": "https://ipgotv.net.br/tv/tvext/band/",
+    "stream": "https://5cf4a2c2512a2.streamlock.net/rbatv/rbatv/playlist.m3u8",
     "stream_type": "hls/mpd"
   }
 ]
