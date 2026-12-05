@@ -3052,7 +3052,7 @@
     "category": "TV",
     "source": "KE TV",
     "page": "https://www.ketv.com.br/canal/rede-globo",
-    "stream": "https://live-ber-sp-08-37.video.globo.com/j/eyJhbGciOiJSUzUxMiIsImtpZCI6IjEiLCJ0eXAiOiJKV1QifQ.eyJjb3VudHJ5X2NvZGUiOiJCUiIsImRvbWFpbiI6ImxpdmUtYmVyLXNwLTA4LTM3LnZpZGVvLmdsb2JvLmNvbSIsImV4cCI6MTc5NjI0ODYwNiwiaWF0IjoxNzk2MjI3MDA2LCJpc3MiOiJwbGF5YmFjay1hcGktcHJvZC1nY3AiLCJvd25lciI6IjIwOTE3MWExLTVkMGQtNDE4NS04NTlhLTQ0NWFhZDc3N2UzNCIsInBhdGgiOiIvbGl2ZS9mKGk9MikvZ2xvYm8tc3AxL3BsYXlsaXN0Lm0zdTgifQ.iPZ5TJHfwrrWpczeDFGG_3JzTsNEkv0E2H0gurAe52f4ZEnX6gCjGq15njITb7v97sCOKKqAq3NK-sIqlpGiGih9P-hV61MO0xrEA9WfhCYLsU14J62apsEAQ0AYQHINcaoh8jWLv36AyWjg6PZHMkFeaEWVIHbWXYTs2f29Gm1f3nPHkRGAlBHaQyxkTooaRxxU3wfkCJxK3MO17ozPoPD5aYJrI2z7KQxbwCHcvSxDSHgMtEULk610TgKaRqaeVlnP-ZqHz7V8WyjLuDotJDiYu3x3rLNQa5z1iLSGhu5UCc1y2tq9HizXgmQNSswbUbgQEtyu-_bH_iuIo8OkTw/live/f(i=2)/globo-sp1/playlist.m3u8?originpath=/linear/hls/pa/event/7FmqayJxQeWEBgUKPF41iQ/stream/93dbbac7-f3fd-4737-8da5-9bdd141fa305:SCL2/variant/948a9488ed38e10847b10db21d35752d/bandwidth/6577000.m3u8",
+    "stream": "https://live-ber-sp-05-02.video.globo.com/j/eyJhbGciOiJSUzUxMiIsImtpZCI6IjEiLCJ0eXAiOiJKV1QifQ.eyJjb3VudHJ5X2NvZGUiOiJCUiIsImRvbWFpbiI6ImxpdmUtYmVyLXNwLTA1LTAyLnZpZGVvLmdsb2JvLmNvbSIsImV4cCI6MTc5NjUxMDk0NywiaWF0IjoxNzk2NDg5MzQ3LCJpc3MiOiJwbGF5YmFjay1hcGktcHJvZC1nY3AiLCJvd25lciI6IjIwOTE3MWExLTVkMGQtNDE4NS04NTlhLTQ0NWFhZDc3N2UzNCIsInBhdGgiOiIvbGl2ZS9mKGk9MikvZ2xvYm8tc3AxL3BsYXlsaXN0Lm0zdTgifQ.GH_G-huuQ3Ujg8YVHJ1VmwQDvIl9rWJs9kvXPpyGlui7mcfmYsYcwYV-8ct7mPCC_sxMve6WcbS6CwutFmy-R0eZK6vHiQpFMisRWSAWyA6j-jve0sR-xwCoHGmrqUJRsNe4bKhapOnketHEmFs2x8DmgyzC48uWiFR7-ciTOhT_EK_rQO0R8DCpX4bInsgBbtIW7Yh3Uf58BeAKPb339QcxXWjiNQdkZuB02O4YUEwJS06RmyGpQhUawWAFVcfevnIlCiYGVj8K5RmpHgulmtFcR0f9Ad8L85TSM9e0cf0GT9oP2aiSsuOU_pa5j-w3_TT6ejGAMy5vBZAL377HcQ/live/f(i=2)/globo-sp1/playlist.m3u8?originpath=/linear/hls/pa/event/7FmqayJxQeWEBgUKPF41iQ/stream/64366081-51c1-49d2-a10d-4d1a106ae987:SCL2/variant/948a9488ed38e10847b10db21d35752d/bandwidth/6577000.m3u8",
     "stream_type": "hls/mpd"
   },
   {
@@ -3148,7 +3148,7 @@
     "category": "TV",
     "source": "TVAOVIVO.VIP",
     "page": "https://www.tvaovivo.vip/canal/cnn-brasil-youtube",
-    "stream": "https://www.youtube.com/watch?v=Dpc3Jvn2qMg",
+    "stream": "https://www.youtube.com/watch?v=Jg7tilaY7Fg",
     "stream_type": "youtube"
   },
   {
@@ -4141,6 +4141,30 @@
     "source": "IPGO Web TV",
     "page": "https://ipgotv.net.br/tv/tvext/band/",
     "stream": "https://5cf4a2c2512a2.streamlock.net/rbatv/rbatv/playlist.m3u8",
+    "stream_type": "hls/mpd"
+  },
+  {
+    "name": "Xtreme TV ao vivo grátis online | KE TV",
+    "category": "TV",
+    "source": "KE TV",
+    "page": "https://www.ketv.com.br/canal/xtreme-tv",
+    "stream": "https://video11.logicahost.com.br/xtremetv/xtremetv/playlist.m3u8",
+    "stream_type": "hls/mpd"
+  },
+  {
+    "name": "CBTV ao vivo grátis online | KE TV",
+    "category": "TV",
+    "source": "KE TV",
+    "page": "https://www.ketv.com.br/canal/cbtv",
+    "stream": "https://stmv2.samcast.com.br/carla7379/carla7379/playlist.m3u8",
+    "stream_type": "hls/mpd"
+  },
+  {
+    "name": "BRKS TV ao vivo grátis online | KE TV",
+    "category": "TV",
+    "source": "KE TV",
+    "page": "https://www.ketv.com.br/canal/brks-tv",
+    "stream": "https://stmv8.samcast.com.br/alvaro9088/alvaro9088/playlist.m3u8",
     "stream_type": "hls/mpd"
   }
 ]

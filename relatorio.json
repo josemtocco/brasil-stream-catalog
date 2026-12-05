@@ -1,8 +1,8 @@
 {
   "status": "updated",
-  "discovered": 337,
-  "valid": 301,
-  "published": 518,
+  "discovered": 336,
+  "valid": 300,
+  "published": 521,
   "sources": [
     {
       "source": "AM Canais",
@@ -12,7 +12,7 @@
     },
     {
       "source": "KE TV",
-      "pages_scanned": 17,
+      "pages_scanned": 20,
       "channel_candidates": 500,
       "records": 132
     },
@@ -49,8 +49,8 @@
     {
       "source": "IPGO Web TV",
       "pages_scanned": 160,
-      "channel_candidates": 418,
-      "records": 174
+      "channel_candidates": 419,
+      "records": 173
     },
     {
       "source": "MultiRádio",
