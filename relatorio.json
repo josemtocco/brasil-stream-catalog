@@ -1,7 +1,7 @@
 {
   "status": "updated",
   "discovered": 337,
-  "valid": 300,
+  "valid": 301,
   "published": 518,
   "sources": [
     {
@@ -49,7 +49,7 @@
     {
       "source": "IPGO Web TV",
       "pages_scanned": 160,
-      "channel_candidates": 416,
+      "channel_candidates": 418,
       "records": 174
     },
     {
