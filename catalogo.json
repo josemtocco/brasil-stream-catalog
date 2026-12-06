@@ -964,7 +964,7 @@
     "category": "TV",
     "source": "KE TV",
     "page": "https://www.ketv.com.br/canal/tvi-reality",
-    "stream": "https://video-auth7.iol.pt/live_tvi_reality/live_tvi_reality/edge_servers/tvireality-720_passthrough/chunks.m3u8?nimblesessionid=485172982&wmsAuthSign=c2VydmVyX3RpbWU9MTEvMjcvMjAyNiA4OjExOjU1IEFNJmhhc2hfdmFsdWU9MWExVG5rK01sSzUrTjMreTJVK3dHUT09JnZhbGlkbWludXRlcz0xNDQwJmlkPTkyOGQwMGRhLWM5NmItNDM4MC04MGU4LTc5Yjc1NzdhYWM4YQ==",
+    "stream": "https://video-auth7.iol.pt/live_tvi_reality/live_tvi_reality/edge_servers/tvireality-720_passthrough/chunks.m3u8?nimblesessionid=501055942&wmsAuthSign=c2VydmVyX3RpbWU9MTIvNi8yMDI2IDM6NjoxNiBQTSZoYXNoX3ZhbHVlPUF6THV5SGNvTFFtVFlEMTN1WXI5MGc9PSZ2YWxpZG1pbnV0ZXM9MTQ0MCZpZD1hNTUxNjBiNy0zZmNkLTRkYTAtODAwZi1mOWY3N2NlYTE4ZTI=",
     "stream_type": "hls/mpd"
   },
   {
@@ -972,7 +972,7 @@
     "category": "TV",
     "source": "KE TV",
     "page": "https://www.ketv.com.br/canal/tvi-ficcao",
-    "stream": "https://video-auth7.iol.pt/live_tvi_ficcao/live_tvi_ficcao/edge_servers/tvificcao-720p/chunks.m3u8?nimblesessionid=485174050&wmsAuthSign=c2VydmVyX3RpbWU9MTEvMjcvMjAyNiA4OjExOjU1IEFNJmhhc2hfdmFsdWU9MWExVG5rK01sSzUrTjMreTJVK3dHUT09JnZhbGlkbWludXRlcz0xNDQwJmlkPTkyOGQwMGRhLWM5NmItNDM4MC04MGU4LTc5Yjc1NzdhYWM4YQ==",
+    "stream": "https://video-auth7.iol.pt/live_tvi_ficcao/live_tvi_ficcao/edge_servers/tvificcao-720p/chunks.m3u8?nimblesessionid=501058968&wmsAuthSign=c2VydmVyX3RpbWU9MTIvNi8yMDI2IDM6NjoxNiBQTSZoYXNoX3ZhbHVlPUF6THV5SGNvTFFtVFlEMTN1WXI5MGc9PSZ2YWxpZG1pbnV0ZXM9MTQ0MCZpZD1hNTUxNjBiNy0zZmNkLTRkYTAtODAwZi1mOWY3N2NlYTE4ZTI=",
     "stream_type": "hls/mpd"
   },
   {
@@ -1068,7 +1068,7 @@
     "category": "TV",
     "source": "KE TV",
     "page": "https://www.ketv.com.br/canal/tvi-internacional-ao-vivo-portugal-para-o-mundo",
-    "stream": "https://video-auth7.iol.pt/live_tvi_internacional/live_tvi_internacional/edge_servers/tviinternacional-720p/chunks.m3u8?nimblesessionid=485176343&wmsAuthSign=c2VydmVyX3RpbWU9MTEvMjcvMjAyNiA4OjExOjU1IEFNJmhhc2hfdmFsdWU9MWExVG5rK01sSzUrTjMreTJVK3dHUT09JnZhbGlkbWludXRlcz0xNDQwJmlkPTkyOGQwMGRhLWM5NmItNDM4MC04MGU4LTc5Yjc1NzdhYWM4YQ==",
+    "stream": "https://video-auth7.iol.pt/live_tvi_internacional/live_tvi_internacional/edge_servers/tviinternacional-720p/chunks.m3u8?nimblesessionid=501054932&wmsAuthSign=c2VydmVyX3RpbWU9MTIvNi8yMDI2IDM6NjoxNiBQTSZoYXNoX3ZhbHVlPUF6THV5SGNvTFFtVFlEMTN1WXI5MGc9PSZ2YWxpZG1pbnV0ZXM9MTQ0MCZpZD1hNTUxNjBiNy0zZmNkLTRkYTAtODAwZi1mOWY3N2NlYTE4ZTI=",
     "stream_type": "hls/mpd"
   },
   {
@@ -3052,7 +3052,7 @@
     "category": "TV",
     "source": "KE TV",
     "page": "https://www.ketv.com.br/canal/rede-globo",
-    "stream": "https://live-ber-sp-05-02.video.globo.com/j/eyJhbGciOiJSUzUxMiIsImtpZCI6IjEiLCJ0eXAiOiJKV1QifQ.eyJjb3VudHJ5X2NvZGUiOiJCUiIsImRvbWFpbiI6ImxpdmUtYmVyLXNwLTA1LTAyLnZpZGVvLmdsb2JvLmNvbSIsImV4cCI6MTc5NjUxMDk0NywiaWF0IjoxNzk2NDg5MzQ3LCJpc3MiOiJwbGF5YmFjay1hcGktcHJvZC1nY3AiLCJvd25lciI6IjIwOTE3MWExLTVkMGQtNDE4NS04NTlhLTQ0NWFhZDc3N2UzNCIsInBhdGgiOiIvbGl2ZS9mKGk9MikvZ2xvYm8tc3AxL3BsYXlsaXN0Lm0zdTgifQ.GH_G-huuQ3Ujg8YVHJ1VmwQDvIl9rWJs9kvXPpyGlui7mcfmYsYcwYV-8ct7mPCC_sxMve6WcbS6CwutFmy-R0eZK6vHiQpFMisRWSAWyA6j-jve0sR-xwCoHGmrqUJRsNe4bKhapOnketHEmFs2x8DmgyzC48uWiFR7-ciTOhT_EK_rQO0R8DCpX4bInsgBbtIW7Yh3Uf58BeAKPb339QcxXWjiNQdkZuB02O4YUEwJS06RmyGpQhUawWAFVcfevnIlCiYGVj8K5RmpHgulmtFcR0f9Ad8L85TSM9e0cf0GT9oP2aiSsuOU_pa5j-w3_TT6ejGAMy5vBZAL377HcQ/live/f(i=2)/globo-sp1/playlist.m3u8?originpath=/linear/hls/pa/event/7FmqayJxQeWEBgUKPF41iQ/stream/64366081-51c1-49d2-a10d-4d1a106ae987:SCL2/variant/948a9488ed38e10847b10db21d35752d/bandwidth/6577000.m3u8",
+    "stream": "https://live-ber-sp-08-38.video.globo.com/j/eyJhbGciOiJSUzUxMiIsImtpZCI6IjEiLCJ0eXAiOiJKV1QifQ.eyJjb3VudHJ5X2NvZGUiOiJCUiIsImRvbWFpbiI6ImxpdmUtYmVyLXNwLTA4LTM4LnZpZGVvLmdsb2JvLmNvbSIsImV4cCI6MTc5NjU5NTEzNiwiaWF0IjoxNzk2NTczNTM2LCJpc3MiOiJwbGF5YmFjay1hcGktcHJvZC1nY3AiLCJvd25lciI6IjIwOTE3MWExLTVkMGQtNDE4NS04NTlhLTQ0NWFhZDc3N2UzNCIsInBhdGgiOiIvbGl2ZS9mKGk9MikvZ2xvYm8tc3AxL3BsYXlsaXN0Lm0zdTgifQ.GMRtcJLfUasYj2yB_UG5rlI_VvNHKG6lSZ9WQMUcD_tGxiViWIuf46lxSaauITRDOIYSPK1P3HJ8Tbh0ZXXyyi0UvNwc0Pq4wCl8siD_GUTZNZsWgrtPei8iHBtTNLoBIDqarc2xF18w0oDGh6YU4KYkzYCK5OQgl83fako3VfI8NMKYxTEWWI41JXrVztpN-NHDflMmzsRSb4Mvej6GScBKcAfTwinusdjFs6IDU58s02XlkLo0z3qgxN8QSg8eyXBQQDuVgC-v8rvlPtQ41FLvjKA8hXMXqfs6--pVKUsvGJd0Qqf1ky9Onj5skRHU5D9BaQShm6EQ8ErxeX5-TA/live/f(i=2)/globo-sp1/playlist.m3u8?originpath=/linear/hls/pa/event/7FmqayJxQeWEBgUKPF41iQ/stream/cf5f1009-6135-4650-8977-01f71648745d:SCL2/variant/948a9488ed38e10847b10db21d35752d/bandwidth/6577000.m3u8",
     "stream_type": "hls/mpd"
   },
   {
@@ -3148,7 +3148,7 @@
     "category": "TV",
     "source": "TVAOVIVO.VIP",
     "page": "https://www.tvaovivo.vip/canal/cnn-brasil-youtube",
-    "stream": "https://www.youtube.com/watch?v=lVd7ywDSab0",
+    "stream": "https://www.youtube.com/watch?v=GhJW7mQGutY",
     "stream_type": "youtube"
   },
   {
@@ -3828,7 +3828,7 @@
     "category": "TV",
     "source": "KE TV",
     "page": "https://www.ketv.com.br/canal/v-tvi",
-    "stream": "https://video-auth7.iol.pt/live_vmais/live_vmais/edge_servers/vmais-720p/chunks.m3u8?nimblesessionid=485171835&wmsAuthSign=c2VydmVyX3RpbWU9MTEvMjcvMjAyNiA4OjExOjU1IEFNJmhhc2hfdmFsdWU9MWExVG5rK01sSzUrTjMreTJVK3dHUT09JnZhbGlkbWludXRlcz0xNDQwJmlkPTkyOGQwMGRhLWM5NmItNDM4MC04MGU4LTc5Yjc1NzdhYWM4YQ==",
+    "stream": "https://video-auth7.iol.pt/live_vmais/live_vmais/edge_servers/vmais-720p/chunks.m3u8?nimblesessionid=501057264&wmsAuthSign=c2VydmVyX3RpbWU9MTIvNi8yMDI2IDM6NjoxNiBQTSZoYXNoX3ZhbHVlPUF6THV5SGNvTFFtVFlEMTN1WXI5MGc9PSZ2YWxpZG1pbnV0ZXM9MTQ0MCZpZD1hNTUxNjBiNy0zZmNkLTRkYTAtODAwZi1mOWY3N2NlYTE4ZTI=",
     "stream_type": "hls/mpd"
   },
   {
@@ -4165,6 +4165,46 @@
     "source": "KE TV",
     "page": "https://www.ketv.com.br/canal/brks-tv",
     "stream": "https://stmv8.samcast.com.br/alvaro9088/alvaro9088/playlist.m3u8",
+    "stream_type": "hls/mpd"
+  },
+  {
+    "name": "Tv Imprensa ao vivo grátis online | KE TV",
+    "category": "TV",
+    "source": "KE TV",
+    "page": "https://www.ketv.com.br/canal/tv-imprensa",
+    "stream": "https://tv02.zas.media:1936/imprensa/imprensa/chunklist_w352548259.m3u8",
+    "stream_type": "hls/mpd"
+  },
+  {
+    "name": "Nasci Para Cantar ao vivo grátis online | KE TV",
+    "category": "TV",
+    "source": "KE TV",
+    "page": "https://www.ketv.com.br/canal/nasci-para-cantar",
+    "stream": "https://nasciparacantarserver.hopto.me:8443/hls/stream1.m3u8",
+    "stream_type": "hls/mpd"
+  },
+  {
+    "name": "ON FM Portugal ao vivo grátis online | KE TV",
+    "category": "TV",
+    "source": "KE TV",
+    "page": "https://www.ketv.com.br/canal/on-fm-portugal",
+    "stream": "https://5ce9406b73c33.streamlock.net/ONFM/livestream/chunklist_w73765765.m3u8",
+    "stream_type": "hls/mpd"
+  },
+  {
+    "name": "Las Estrellas ao vivo grátis online | KE TV",
+    "category": "TV",
+    "source": "KE TV",
+    "page": "https://www.ketv.com.br/canal/las-estrellas",
+    "stream": "https://channel01-onlymex.akamaized.net/hls/live/2022749/event01/index_6.m3u8",
+    "stream_type": "hls/mpd"
+  },
+  {
+    "name": "Rede Manchete ao vivo grátis online | KE TV",
+    "category": "TV",
+    "source": "KE TV",
+    "page": "https://www.ketv.com.br/canal/rede-manchete",
+    "stream": "https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8",
     "stream_type": "hls/mpd"
   }
 ]

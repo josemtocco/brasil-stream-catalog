@@ -184,7 +184,7 @@ https://n18syndication.akamaized.net/bpk-tv/CNN_News18_NW18_MOB/output01/CNN_New
 #EXTINF:-1 tvg-name="CNN Brasil ao vivo grátis online | KE TV" group-title="TV",CNN Brasil ao vivo grátis online | KE TV
 https://amg01391-sbtinfast-amg01391c4-lg-br-4597.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg01391-addigital-cnnbrasil-lgbr/cb573e1e7b6c608d84c83f60cef24282967b3dcb0e6c886470af4a9765d97800dbe8ae84ae5b910c4c9e1fc061017d360439cd1dd56c49c1da63b820743c4b21fdcde00080dd0d0cb1df11292ca36265299a7369cc350f7bd2ec5a2f803ebe764c53cb017c593f88f258a8744cc59e0a957f39e8fc8b307b24455a9c5a43e6a64ed6abb64244dd6ebfb102488b2f57f38117ced415e9d48746cf128627ec159cc4f196da11d7d28c32f85ee7360d5b762e988421a12e3cdcabf2e3842f1052243c67a4c5b1ec4f268f4b3124929df89e15319753eb5fec5338ae14900fa53d8f79a30aa69b3ec8577e6c23335083d15a7332acedaf99b9415b2cba49c39bbf404ce39f277948895dd9372737da9aa171d49445c6e671c2dc036c70de7d9c9094e523964cde88487292e054d24c634366160b855ceda96cd416ed79bdc21c1bfb2c2eb0b75ade8fd552312d1ac8d01e9c2412b7df8494cc4e15fe204a0aa630821b3265c2623827a535afce752ca8361a89300afe5a1e8956b3ed7fa2e988b346739ef6f36fd323afb903d9f3428e683f520dfab20f57574370d5a137586237930bb49d9aa1440806ede5c4b195006f496a4112298fe5a821cedc8e7953468f0354151e7a209f0ad266c81309517ebb79fd984925d5487157a9cd5670536f84c7a28e81c2b82d9876d0ddf22a203d4d19d31601216b93fbcd6ef4364f716d4ec2684046ae0c4e4dfa9faab4c0d78eaf7b923c8c04fe968932a6a54d2d6641655a4e274dd8/197/1920x1080_7582265/index.m3u8
 #EXTINF:-1 tvg-name="CNN Brasil ao vivo no YouTube: onde assistir · TVAOVIVO.VIP" group-title="TV",CNN Brasil ao vivo no YouTube: onde assistir · TVAOVIVO.VIP
-https://www.youtube.com/watch?v=lVd7ywDSab0
+https://www.youtube.com/watch?v=GhJW7mQGutY
 #EXTINF:-1 tvg-name="CNN Portugal ao vivo grátis online | KE TV" group-title="TV",CNN Portugal ao vivo grátis online | KE TV
 https://video-auth1.iol.pt/live_cnn/live_cnn/edge_servers/cnn-720p/chunks.m3u8?nimblesessionid=1535712047&wmsAuthSign=c2VydmVyX3RpbWU9OS8yMy8yMDI2IDEyOjE2OjAgUE0maGFzaF92YWx1ZT1HbGJpdDAzejluek9qUEwzcmdYQmx3PT0mdmFsaWRtaW51dGVzPTE0NDAmaWQ9MDZiZDkwODEtNGE5Ny00MjJhLWI3MTEtMzZhZTkxZDliMjll
 #EXTINF:-1 tvg-name="CNN | AM Canais" group-title="TV",CNN | AM Canais
@@ -323,6 +323,8 @@ https://stmv1.srvif.com/tvadorando/tvadorando/playlist.m3u8
 https://tv.broadcasting.ro/kisstv/a629c031-2170-4ee9-a36d-87a891aa3131_output_0.m3u8
 #EXTINF:-1 tvg-name="Kuriakos Kids ao vivo grátis online | KE TV" group-title="TV",Kuriakos Kids ao vivo grátis online | KE TV
 https://w2.manasat.com/kkids/smil:kkids.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="Las Estrellas ao vivo grátis online | KE TV" group-title="TV",Las Estrellas ao vivo grátis online | KE TV
+https://channel01-onlymex.akamaized.net/hls/live/2022749/event01/index_6.m3u8
 #EXTINF:-1 tvg-name="Ldnews TV — MultiRádio Web TV" group-title="TV",Ldnews TV — MultiRádio Web TV
 https://stmv3.voxtvhd.com.br/leandroenzo/leandroenzo/playlist.m3u8
 #EXTINF:-1 tvg-name="Livre TV ao vivo Notícias, futebol amador e eventos de Parnamirim e da Grande Natal na web TV ao vivo grátis online | KE TV" group-title="TV",Livre TV ao vivo Notícias, futebol amador e eventos de Parnamirim e da Grande Natal na web TV ao vivo grátis online | KE TV
@@ -383,6 +385,8 @@ https://appletree-mytime-samsungbrazil.amagi.tv/playlist.m3u8
 https://ogc-nsprt-tcl-roku-syndication.otteravision.com/ogc/nsprt/nsprt_720p.m3u8
 #EXTINF:-1 tvg-name="n-sports | AM Canais" group-title="TV",n-sports | AM Canais
 https://sbtnews.maissbt.com/3.m3u8
+#EXTINF:-1 tvg-name="Nasci Para Cantar ao vivo grátis online | KE TV" group-title="TV",Nasci Para Cantar ao vivo grátis online | KE TV
+https://nasciparacantarserver.hopto.me:8443/hls/stream1.m3u8
 #EXTINF:-1 tvg-name="nativa | AM Canais" group-title="TV",nativa | AM Canais
 https://sbtnews.maissbt.com/3.m3u8
 #EXTINF:-1 tvg-name="NATURE TIME" group-title="TV",NATURE TIME
@@ -413,6 +417,8 @@ https://stmv3.srvsh.com.br/heliononato9350/heliononato9350/playlist.m3u8
 https://amg00658-amg00658c102-canelatv-international-7231.playouts.now.amagi.tv/1080p/index.m3u8
 #EXTINF:-1 tvg-name="NOVELISIMA" group-title="TV",NOVELISIMA
 https://cis-no-es.otteravision.com/cis/no_es/no_es_720p_high.m3u8
+#EXTINF:-1 tvg-name="ON FM Portugal ao vivo grátis online | KE TV" group-title="TV",ON FM Portugal ao vivo grátis online | KE TV
+https://5ce9406b73c33.streamlock.net/ONFM/livestream/chunklist_w73765765.m3u8
 #EXTINF:-1 tvg-name="OS DETETIVES ao vivo grátis online | KE TV" group-title="TV",OS DETETIVES ao vivo grátis online | KE TV
 https://video11.logicahost.com.br/detetives/detetives/chunklist_w711519238.m3u8
 #EXTINF:-1 tvg-name="Os Smurfs ao vivo grátis online | KE TV" group-title="TV",Os Smurfs ao vivo grátis online | KE TV
@@ -494,13 +500,15 @@ https://www.youtube.com/watch?v=cAPD4i7mBNc
 #EXTINF:-1 tvg-name="REDE DE RÁDIO E TV WEB JESUS CRISTO PARA AS NAÇÕES ao vivo grátis online | KE TV" group-title="TV",REDE DE RÁDIO E TV WEB JESUS CRISTO PARA AS NAÇÕES ao vivo grátis online | KE TV
 https://stmv4.liveplushd.com.br/robertomaciel/robertomaciel/chunklist_w338675785.m3u8
 #EXTINF:-1 tvg-name="Rede Globo ao vivo grátis online | KE TV" group-title="TV",Rede Globo ao vivo grátis online | KE TV
-https://live-ber-sp-05-02.video.globo.com/j/eyJhbGciOiJSUzUxMiIsImtpZCI6IjEiLCJ0eXAiOiJKV1QifQ.eyJjb3VudHJ5X2NvZGUiOiJCUiIsImRvbWFpbiI6ImxpdmUtYmVyLXNwLTA1LTAyLnZpZGVvLmdsb2JvLmNvbSIsImV4cCI6MTc5NjUxMDk0NywiaWF0IjoxNzk2NDg5MzQ3LCJpc3MiOiJwbGF5YmFjay1hcGktcHJvZC1nY3AiLCJvd25lciI6IjIwOTE3MWExLTVkMGQtNDE4NS04NTlhLTQ0NWFhZDc3N2UzNCIsInBhdGgiOiIvbGl2ZS9mKGk9MikvZ2xvYm8tc3AxL3BsYXlsaXN0Lm0zdTgifQ.GH_G-huuQ3Ujg8YVHJ1VmwQDvIl9rWJs9kvXPpyGlui7mcfmYsYcwYV-8ct7mPCC_sxMve6WcbS6CwutFmy-R0eZK6vHiQpFMisRWSAWyA6j-jve0sR-xwCoHGmrqUJRsNe4bKhapOnketHEmFs2x8DmgyzC48uWiFR7-ciTOhT_EK_rQO0R8DCpX4bInsgBbtIW7Yh3Uf58BeAKPb339QcxXWjiNQdkZuB02O4YUEwJS06RmyGpQhUawWAFVcfevnIlCiYGVj8K5RmpHgulmtFcR0f9Ad8L85TSM9e0cf0GT9oP2aiSsuOU_pa5j-w3_TT6ejGAMy5vBZAL377HcQ/live/f(i=2)/globo-sp1/playlist.m3u8?originpath=/linear/hls/pa/event/7FmqayJxQeWEBgUKPF41iQ/stream/64366081-51c1-49d2-a10d-4d1a106ae987:SCL2/variant/948a9488ed38e10847b10db21d35752d/bandwidth/6577000.m3u8
+https://live-ber-sp-08-38.video.globo.com/j/eyJhbGciOiJSUzUxMiIsImtpZCI6IjEiLCJ0eXAiOiJKV1QifQ.eyJjb3VudHJ5X2NvZGUiOiJCUiIsImRvbWFpbiI6ImxpdmUtYmVyLXNwLTA4LTM4LnZpZGVvLmdsb2JvLmNvbSIsImV4cCI6MTc5NjU5NTEzNiwiaWF0IjoxNzk2NTczNTM2LCJpc3MiOiJwbGF5YmFjay1hcGktcHJvZC1nY3AiLCJvd25lciI6IjIwOTE3MWExLTVkMGQtNDE4NS04NTlhLTQ0NWFhZDc3N2UzNCIsInBhdGgiOiIvbGl2ZS9mKGk9MikvZ2xvYm8tc3AxL3BsYXlsaXN0Lm0zdTgifQ.GMRtcJLfUasYj2yB_UG5rlI_VvNHKG6lSZ9WQMUcD_tGxiViWIuf46lxSaauITRDOIYSPK1P3HJ8Tbh0ZXXyyi0UvNwc0Pq4wCl8siD_GUTZNZsWgrtPei8iHBtTNLoBIDqarc2xF18w0oDGh6YU4KYkzYCK5OQgl83fako3VfI8NMKYxTEWWI41JXrVztpN-NHDflMmzsRSb4Mvej6GScBKcAfTwinusdjFs6IDU58s02XlkLo0z3qgxN8QSg8eyXBQQDuVgC-v8rvlPtQ41FLvjKA8hXMXqfs6--pVKUsvGJd0Qqf1ky9Onj5skRHU5D9BaQShm6EQ8ErxeX5-TA/live/f(i=2)/globo-sp1/playlist.m3u8?originpath=/linear/hls/pa/event/7FmqayJxQeWEBgUKPF41iQ/stream/cf5f1009-6135-4650-8977-01f71648745d:SCL2/variant/948a9488ed38e10847b10db21d35752d/bandwidth/6577000.m3u8
 #EXTINF:-1 tvg-name="REDE GOSPEL" group-title="TV",REDE GOSPEL
 https://cdn.jmvstream.com/w/LVW-8719/LVW8719_AcLVAxWy5J/playlist.m3u8
 #EXTINF:-1 tvg-name="Rede Impacto Gospel TV ao vivo grátis online | KE TV" group-title="TV",Rede Impacto Gospel TV ao vivo grátis online | KE TV
 https://radiosnet.site/hls/redeimpactogospeltv/redeimpactogospeltv.m3u8
 #EXTINF:-1 tvg-name="Rede Impacto Gospel TV — MultiRádio Web TV" group-title="TV",Rede Impacto Gospel TV — MultiRádio Web TV
 https://radiosnet.site/hls/redeimpactogospeltv/redeimpactogospeltv.m3u8
+#EXTINF:-1 tvg-name="Rede Manchete ao vivo grátis online | KE TV" group-title="TV",Rede Manchete ao vivo grátis online | KE TV
+https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8
 #EXTINF:-1 tvg-name="Rede Minas ao vivo grátis online | KE TV" group-title="TV",Rede Minas ao vivo grátis online | KE TV
 https://8hzcavccys.zoeweb.tv/redeminas/ngrp:redeminas_all/chunklist_b2771072.m3u8
 #EXTINF:-1 tvg-name="Rede MultTV ao vivo grátis online | KE TV" group-title="TV",Rede MultTV ao vivo grátis online | KE TV
@@ -861,6 +869,8 @@ https://tvhorizonte.brasilstream.com.br/hls/tvhorizonte/index.m3u8
 https://s1.tvr.ovh/video83070/video83070/chunklist_w608215173.m3u8
 #EXTINF:-1 tvg-name="TV Imaculada | AM Canais" group-title="TV",TV Imaculada | AM Canais
 https://video08.logicahost.com.br/redeimaculada/redeimaculada/playlist.m3u8
+#EXTINF:-1 tvg-name="Tv Imprensa ao vivo grátis online | KE TV" group-title="TV",Tv Imprensa ao vivo grátis online | KE TV
+https://tv02.zas.media:1936/imprensa/imprensa/chunklist_w352548259.m3u8
 #EXTINF:-1 tvg-name="TV Itapetinga (ES) ao vivo grátis online | KE TV" group-title="TV",TV Itapetinga (ES) ao vivo grátis online | KE TV
 https://stmv1.samcast.com.br/eroaldo15634/eroaldo15634/playlist.m3u8
 #EXTINF:-1 tvg-name="TV JESUS CRISTO PARA AS NAÇÕES" group-title="TV",TV JESUS CRISTO PARA AS NAÇÕES
@@ -958,11 +968,11 @@ https://livecdn.euw1-0005.jwplive.com/live/sites/yXh2UIbN/media/KFXZ5tL6/live.is
 #EXTINF:-1 tvg-name="TVI ao vivo grátis online | KE TV" group-title="TV",TVI ao vivo grátis online | KE TV
 https://video-auth6.iol.pt/live_tvi/live_tvi/edge_servers/tvi-720p/chunks.m3u8?nimblesessionid=2971005249&wmsAuthSign=c2VydmVyX3RpbWU9MTAvMjIvMjAyNiA1OjQ2OjYgUE0maGFzaF92YWx1ZT1pNWc5TmxKNGFaQ2x4WmFOSUdkWDhBPT0mdmFsaWRtaW51dGVzPTE0NDAmaWQ9OGViNmVlODctN2Q5Mi00ZjE4LTg4MmItYzVjMzMzOGU3MTEx
 #EXTINF:-1 tvg-name="TVI Ficção ao vivo grátis online | KE TV" group-title="TV",TVI Ficção ao vivo grátis online | KE TV
-https://video-auth7.iol.pt/live_tvi_ficcao/live_tvi_ficcao/edge_servers/tvificcao-720p/chunks.m3u8?nimblesessionid=485174050&wmsAuthSign=c2VydmVyX3RpbWU9MTEvMjcvMjAyNiA4OjExOjU1IEFNJmhhc2hfdmFsdWU9MWExVG5rK01sSzUrTjMreTJVK3dHUT09JnZhbGlkbWludXRlcz0xNDQwJmlkPTkyOGQwMGRhLWM5NmItNDM4MC04MGU4LTc5Yjc1NzdhYWM4YQ==
+https://video-auth7.iol.pt/live_tvi_ficcao/live_tvi_ficcao/edge_servers/tvificcao-720p/chunks.m3u8?nimblesessionid=501058968&wmsAuthSign=c2VydmVyX3RpbWU9MTIvNi8yMDI2IDM6NjoxNiBQTSZoYXNoX3ZhbHVlPUF6THV5SGNvTFFtVFlEMTN1WXI5MGc9PSZ2YWxpZG1pbnV0ZXM9MTQ0MCZpZD1hNTUxNjBiNy0zZmNkLTRkYTAtODAwZi1mOWY3N2NlYTE4ZTI=
 #EXTINF:-1 tvg-name="TVI Internacional ao vivo — Portugal para o mundo ao vivo grátis online | KE TV" group-title="TV",TVI Internacional ao vivo — Portugal para o mundo ao vivo grátis online | KE TV
-https://video-auth7.iol.pt/live_tvi_internacional/live_tvi_internacional/edge_servers/tviinternacional-720p/chunks.m3u8?nimblesessionid=485176343&wmsAuthSign=c2VydmVyX3RpbWU9MTEvMjcvMjAyNiA4OjExOjU1IEFNJmhhc2hfdmFsdWU9MWExVG5rK01sSzUrTjMreTJVK3dHUT09JnZhbGlkbWludXRlcz0xNDQwJmlkPTkyOGQwMGRhLWM5NmItNDM4MC04MGU4LTc5Yjc1NzdhYWM4YQ==
+https://video-auth7.iol.pt/live_tvi_internacional/live_tvi_internacional/edge_servers/tviinternacional-720p/chunks.m3u8?nimblesessionid=501054932&wmsAuthSign=c2VydmVyX3RpbWU9MTIvNi8yMDI2IDM6NjoxNiBQTSZoYXNoX3ZhbHVlPUF6THV5SGNvTFFtVFlEMTN1WXI5MGc9PSZ2YWxpZG1pbnV0ZXM9MTQ0MCZpZD1hNTUxNjBiNy0zZmNkLTRkYTAtODAwZi1mOWY3N2NlYTE4ZTI=
 #EXTINF:-1 tvg-name="TVI Reality Big Brother - Big Brother Verão - Ligação à Casa ao vivo grátis online | KE TV" group-title="TV",TVI Reality Big Brother - Big Brother Verão - Ligação à Casa ao vivo grátis online | KE TV
-https://video-auth7.iol.pt/live_tvi_reality/live_tvi_reality/edge_servers/tvireality-720_passthrough/chunks.m3u8?nimblesessionid=485172982&wmsAuthSign=c2VydmVyX3RpbWU9MTEvMjcvMjAyNiA4OjExOjU1IEFNJmhhc2hfdmFsdWU9MWExVG5rK01sSzUrTjMreTJVK3dHUT09JnZhbGlkbWludXRlcz0xNDQwJmlkPTkyOGQwMGRhLWM5NmItNDM4MC04MGU4LTc5Yjc1NzdhYWM4YQ==
+https://video-auth7.iol.pt/live_tvi_reality/live_tvi_reality/edge_servers/tvireality-720_passthrough/chunks.m3u8?nimblesessionid=501055942&wmsAuthSign=c2VydmVyX3RpbWU9MTIvNi8yMDI2IDM6NjoxNiBQTSZoYXNoX3ZhbHVlPUF6THV5SGNvTFFtVFlEMTN1WXI5MGc9PSZ2YWxpZG1pbnV0ZXM9MTQ0MCZpZD1hNTUxNjBiNy0zZmNkLTRkYTAtODAwZi1mOWY3N2NlYTE4ZTI=
 #EXTINF:-1 tvg-name="TVitapê ao vivo grátis online | KE TV" group-title="TV",TVitapê ao vivo grátis online | KE TV
 https://stream01.msolutionbrasil.com.br/hls/tvitape/live.m3u8
 #EXTINF:-1 tvg-name="TVL News ao vivo grátis online | KE TV" group-title="TV",TVL News ao vivo grátis online | KE TV
@@ -988,7 +998,7 @@ https://pop2.uniquetv.com.br/hls/uniquesports2.m3u8
 #EXTINF:-1 tvg-name="Unique Sports 3 ao vivo grátis online | KE TV" group-title="TV",Unique Sports 3 ao vivo grátis online | KE TV
 https://pop2.uniquetv.com.br/hls/uniquesports3.m3u8
 #EXTINF:-1 tvg-name="V+ TVI ao vivo grátis online | KE TV" group-title="TV",V+ TVI ao vivo grátis online | KE TV
-https://video-auth7.iol.pt/live_vmais/live_vmais/edge_servers/vmais-720p/chunks.m3u8?nimblesessionid=485171835&wmsAuthSign=c2VydmVyX3RpbWU9MTEvMjcvMjAyNiA4OjExOjU1IEFNJmhhc2hfdmFsdWU9MWExVG5rK01sSzUrTjMreTJVK3dHUT09JnZhbGlkbWludXRlcz0xNDQwJmlkPTkyOGQwMGRhLWM5NmItNDM4MC04MGU4LTc5Yjc1NzdhYWM4YQ==
+https://video-auth7.iol.pt/live_vmais/live_vmais/edge_servers/vmais-720p/chunks.m3u8?nimblesessionid=501057264&wmsAuthSign=c2VydmVyX3RpbWU9MTIvNi8yMDI2IDM6NjoxNiBQTSZoYXNoX3ZhbHVlPUF6THV5SGNvTFFtVFlEMTN1WXI5MGc9PSZ2YWxpZG1pbnV0ZXM9MTQ0MCZpZD1hNTUxNjBiNy0zZmNkLTRkYTAtODAwZi1mOWY3N2NlYTE4ZTI=
 #EXTINF:-1 tvg-name="V2BEAT TV" group-title="TV",V2BEAT TV
 https://abr.de1se01.v2beat.live/playlist.m3u8
 #EXTINF:-1 tvg-name="VIA MORENA" group-title="TV",VIA MORENA
