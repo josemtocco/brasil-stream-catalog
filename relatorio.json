@@ -1,7 +1,7 @@
 {
   "status": "updated",
   "discovered": 336,
-  "valid": 300,
+  "valid": 298,
   "published": 521,
   "sources": [
     {
@@ -12,7 +12,7 @@
     },
     {
       "source": "KE TV",
-      "pages_scanned": 20,
+      "pages_scanned": 18,
       "channel_candidates": 500,
       "records": 132
     },
@@ -37,7 +37,7 @@
     {
       "source": "TVAOVIVO.VIP",
       "pages_scanned": 150,
-      "channel_candidates": 186,
+      "channel_candidates": 165,
       "records": 5
     },
     {
@@ -49,7 +49,7 @@
     {
       "source": "IPGO Web TV",
       "pages_scanned": 160,
-      "channel_candidates": 419,
+      "channel_candidates": 420,
       "records": 173
     },
     {
