@@ -1,7 +1,7 @@
 {
   "status": "updated",
   "discovered": 336,
-  "valid": 299,
+  "valid": 300,
   "published": 526,
   "sources": [
     {
@@ -12,7 +12,7 @@
     },
     {
       "source": "KE TV",
-      "pages_scanned": 17,
+      "pages_scanned": 18,
       "channel_candidates": 500,
       "records": 132
     },
@@ -30,7 +30,7 @@
     },
     {
       "source": "DM Play",
-      "pages_scanned": 9,
+      "pages_scanned": 1,
       "channel_candidates": 0,
       "records": 0
     },
@@ -42,14 +42,14 @@
     },
     {
       "source": "FotoDicas TV",
-      "pages_scanned": 39,
-      "channel_candidates": 35,
+      "pages_scanned": 40,
+      "channel_candidates": 36,
       "records": 0
     },
     {
       "source": "IPGO Web TV",
       "pages_scanned": 160,
-      "channel_candidates": 416,
+      "channel_candidates": 415,
       "records": 173
     },
     {
