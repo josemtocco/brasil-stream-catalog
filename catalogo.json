@@ -3052,7 +3052,7 @@
     "category": "TV",
     "source": "KE TV",
     "page": "https://www.ketv.com.br/canal/rede-globo",
-    "stream": "https://live-ber-sp-08-38.video.globo.com/j/eyJhbGciOiJSUzUxMiIsImtpZCI6IjEiLCJ0eXAiOiJKV1QifQ.eyJjb3VudHJ5X2NvZGUiOiJCUiIsImRvbWFpbiI6ImxpdmUtYmVyLXNwLTA4LTM4LnZpZGVvLmdsb2JvLmNvbSIsImV4cCI6MTc5NjU5NTEzNiwiaWF0IjoxNzk2NTczNTM2LCJpc3MiOiJwbGF5YmFjay1hcGktcHJvZC1nY3AiLCJvd25lciI6IjIwOTE3MWExLTVkMGQtNDE4NS04NTlhLTQ0NWFhZDc3N2UzNCIsInBhdGgiOiIvbGl2ZS9mKGk9MikvZ2xvYm8tc3AxL3BsYXlsaXN0Lm0zdTgifQ.GMRtcJLfUasYj2yB_UG5rlI_VvNHKG6lSZ9WQMUcD_tGxiViWIuf46lxSaauITRDOIYSPK1P3HJ8Tbh0ZXXyyi0UvNwc0Pq4wCl8siD_GUTZNZsWgrtPei8iHBtTNLoBIDqarc2xF18w0oDGh6YU4KYkzYCK5OQgl83fako3VfI8NMKYxTEWWI41JXrVztpN-NHDflMmzsRSb4Mvej6GScBKcAfTwinusdjFs6IDU58s02XlkLo0z3qgxN8QSg8eyXBQQDuVgC-v8rvlPtQ41FLvjKA8hXMXqfs6--pVKUsvGJd0Qqf1ky9Onj5skRHU5D9BaQShm6EQ8ErxeX5-TA/live/f(i=2)/globo-sp1/playlist.m3u8?originpath=/linear/hls/pa/event/7FmqayJxQeWEBgUKPF41iQ/stream/cf5f1009-6135-4650-8977-01f71648745d:SCL2/variant/948a9488ed38e10847b10db21d35752d/bandwidth/6577000.m3u8",
+    "stream": "https://live-ber-sp-05-10.video.globo.com/j/eyJhbGciOiJSUzUxMiIsImtpZCI6IjEiLCJ0eXAiOiJKV1QifQ.eyJjb3VudHJ5X2NvZGUiOiJCUiIsImRvbWFpbiI6ImxpdmUtYmVyLXNwLTA1LTEwLnZpZGVvLmdsb2JvLmNvbSIsImV4cCI6MTc5Njc3MjExNywiaWF0IjoxNzk2NzUwNTE3LCJpc3MiOiJwbGF5YmFjay1hcGktcHJvZC1nY3AiLCJvd25lciI6IjIwOTE3MWExLTVkMGQtNDE4NS04NTlhLTQ0NWFhZDc3N2UzNCIsInBhdGgiOiIvbGl2ZS9mKGk9MikvZ2xvYm8tc3AxL3BsYXlsaXN0Lm0zdTgifQ.N1e75pznJ_QQFWpWNTrF6x6mjctJCITL1CKGbkDsSEngr6KB6W7Sv1IXO2dTTuwT-Uk_Db3siRxlp2u1XEic5zCnIpkD6pX9Wb-ZRY7-k-ULEDUgYv5ou34OWddQ1mpy1bc1KxjloGRaUcgfU71SvDvkPyz0ytG-LEN7zDFgPz6AXrRJdQlJhOb0ZteTZ23P8OekFiZ3Y6prqpsKKQuiEqxQnxRqsm48Gy6QsT8mz2LvTOus65DDakQqBkpkRbL2tWuwhs1Kde7fMeHmjr9S_2Jzr75Vu8DFidmjXNl-TBNPywP-grB1BgoSj-x7k3lwkkmTy4vwZ-tthwH1HGIICw/live/f(i=2)/globo-sp1/playlist.m3u8?originpath=/linear/hls/pa/event/7FmqayJxQeWEBgUKPF41iQ/stream/891e2f15-ff91-4449-baee-6bdba4a96403:SCL2/variant/948a9488ed38e10847b10db21d35752d/bandwidth/6577000.m3u8",
     "stream_type": "hls/mpd"
   },
   {
@@ -3148,7 +3148,7 @@
     "category": "TV",
     "source": "TVAOVIVO.VIP",
     "page": "https://www.tvaovivo.vip/canal/cnn-brasil-youtube",
-    "stream": "https://www.youtube.com/watch?v=jx5o5H0aH5M",
+    "stream": "https://www.youtube.com/watch?v=dRtfx9S3WQQ",
     "stream_type": "youtube"
   },
   {
@@ -3796,7 +3796,7 @@
     "category": "TV",
     "source": "TVAOVIVO.VIP",
     "page": "https://www.tvaovivo.vip/canal/podpah-youtube",
-    "stream": "https://www.youtube.com/watch?v=udy33WnpYp4",
+    "stream": "https://www.youtube.com/watch?v=JOmKC70iFR8",
     "stream_type": "youtube"
   },
   {
@@ -3804,7 +3804,7 @@
     "category": "TV",
     "source": "TVAOVIVO.VIP",
     "page": "https://www.tvaovivo.vip/canal/free-fire-esports-brasil-youtube",
-    "stream": "https://www.youtube.com/watch?v=W-Vs7N9U1Xg",
+    "stream": "https://www.youtube.com/watch?v=Ejnp4hMkAM0",
     "stream_type": "youtube"
   },
   {
@@ -4205,6 +4205,14 @@
     "source": "KE TV",
     "page": "https://www.ketv.com.br/canal/rede-manchete",
     "stream": "https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8",
+    "stream_type": "hls/mpd"
+  },
+  {
+    "name": "CLASSIQUE TV",
+    "category": "TV",
+    "source": "IPGO Web TV",
+    "page": "https://ipgotv.net.br/videostream2/canais/player.php?id=9sZ8fvzD",
+    "stream": "https://stmv1.srvif.com/classique/classique/playlist.m3u8",
     "stream_type": "hls/mpd"
   }
 ]
