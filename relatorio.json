@@ -1,7 +1,7 @@
 {
   "status": "updated",
-  "discovered": 336,
-  "valid": 300,
+  "discovered": 312,
+  "valid": 274,
   "published": 529,
   "sources": [
     {
@@ -38,7 +38,7 @@
       "source": "TVAOVIVO.VIP",
       "pages_scanned": 150,
       "channel_candidates": 164,
-      "records": 4
+      "records": 5
     },
     {
       "source": "FotoDicas TV",
@@ -54,14 +54,14 @@
     },
     {
       "source": "MultiRádio",
-      "pages_scanned": 100,
-      "channel_candidates": 74,
-      "records": 25
+      "pages_scanned": 1,
+      "channel_candidates": 0,
+      "records": 0
     },
     {
       "source": "Televisão.TV",
       "pages_scanned": 260,
-      "channel_candidates": 391,
+      "channel_candidates": 393,
       "records": 1
     }
   ]
