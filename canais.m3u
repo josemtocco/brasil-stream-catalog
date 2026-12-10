@@ -139,6 +139,8 @@ https://amg00658-amg00658c9-canelatv-international-7219.playouts.now.amagi.tv/10
 https://stmv3.voxtvhd.com.br/xtremaretrocartoons/xtremaretrocartoons/playlist.m3u8
 #EXTINF:-1 tvg-name="Canção Nova ao vivo: onde assistir e programação · TVAOVIVO.VIP" group-title="TV",Canção Nova ao vivo: onde assistir e programação · TVAOVIVO.VIP
 https://www.youtube.com/watch?v=nv6UjvAcMj0
+#EXTINF:-1 tvg-name="Caravana Play ao vivo grátis online | KE TV" group-title="TV",Caravana Play ao vivo grátis online | KE TV
+https://stmv2.voxtvhd.com.br/keynni6990/keynni6990/playlist.m3u8
 #EXTINF:-1 tvg-name="Caravana Play — MultiRádio Web TV" group-title="TV",Caravana Play — MultiRádio Web TV
 https://stmv2.voxtvhd.com.br/keynni6990/keynni6990/playlist.m3u8
 #EXTINF:-1 tvg-name="caze-tv | AM Canais" group-title="TV",caze-tv | AM Canais
@@ -325,6 +327,8 @@ https://stmv1.srvif.com/tvadorando/tvadorando/playlist.m3u8
 https://tv.broadcasting.ro/kisstv/a629c031-2170-4ee9-a36d-87a891aa3131_output_0.m3u8
 #EXTINF:-1 tvg-name="Kuriakos Kids ao vivo grátis online | KE TV" group-title="TV",Kuriakos Kids ao vivo grátis online | KE TV
 https://w2.manasat.com/kkids/smil:kkids.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="LA TV — MultiRádio Web TV" group-title="TV",LA TV — MultiRádio Web TV
+https://video11.logicahost.com.br/latv/latv/playlist.m3u8
 #EXTINF:-1 tvg-name="Las Estrellas ao vivo grátis online | KE TV" group-title="TV",Las Estrellas ao vivo grátis online | KE TV
 https://channel01-onlymex.akamaized.net/hls/live/2022749/event01/index_6.m3u8
 #EXTINF:-1 tvg-name="Ldnews TV — MultiRádio Web TV" group-title="TV",Ldnews TV — MultiRádio Web TV
@@ -502,7 +506,7 @@ https://www.youtube.com/watch?v=cAPD4i7mBNc
 #EXTINF:-1 tvg-name="REDE DE RÁDIO E TV WEB JESUS CRISTO PARA AS NAÇÕES ao vivo grátis online | KE TV" group-title="TV",REDE DE RÁDIO E TV WEB JESUS CRISTO PARA AS NAÇÕES ao vivo grátis online | KE TV
 https://stmv4.liveplushd.com.br/robertomaciel/robertomaciel/chunklist_w338675785.m3u8
 #EXTINF:-1 tvg-name="Rede Globo ao vivo grátis online | KE TV" group-title="TV",Rede Globo ao vivo grátis online | KE TV
-https://live-ber-sp-05-10.video.globo.com/j/eyJhbGciOiJSUzUxMiIsImtpZCI6IjEiLCJ0eXAiOiJKV1QifQ.eyJjb3VudHJ5X2NvZGUiOiJCUiIsImRvbWFpbiI6ImxpdmUtYmVyLXNwLTA1LTEwLnZpZGVvLmdsb2JvLmNvbSIsImV4cCI6MTc5Njc3MjExNywiaWF0IjoxNzk2NzUwNTE3LCJpc3MiOiJwbGF5YmFjay1hcGktcHJvZC1nY3AiLCJvd25lciI6IjIwOTE3MWExLTVkMGQtNDE4NS04NTlhLTQ0NWFhZDc3N2UzNCIsInBhdGgiOiIvbGl2ZS9mKGk9MikvZ2xvYm8tc3AxL3BsYXlsaXN0Lm0zdTgifQ.N1e75pznJ_QQFWpWNTrF6x6mjctJCITL1CKGbkDsSEngr6KB6W7Sv1IXO2dTTuwT-Uk_Db3siRxlp2u1XEic5zCnIpkD6pX9Wb-ZRY7-k-ULEDUgYv5ou34OWddQ1mpy1bc1KxjloGRaUcgfU71SvDvkPyz0ytG-LEN7zDFgPz6AXrRJdQlJhOb0ZteTZ23P8OekFiZ3Y6prqpsKKQuiEqxQnxRqsm48Gy6QsT8mz2LvTOus65DDakQqBkpkRbL2tWuwhs1Kde7fMeHmjr9S_2Jzr75Vu8DFidmjXNl-TBNPywP-grB1BgoSj-x7k3lwkkmTy4vwZ-tthwH1HGIICw/live/f(i=2)/globo-sp1/playlist.m3u8?originpath=/linear/hls/pa/event/7FmqayJxQeWEBgUKPF41iQ/stream/891e2f15-ff91-4449-baee-6bdba4a96403:SCL2/variant/948a9488ed38e10847b10db21d35752d/bandwidth/6577000.m3u8
+https://live-ber-sp-15-05.video.globo.com/j/eyJhbGciOiJSUzUxMiIsImtpZCI6IjEiLCJ0eXAiOiJKV1QifQ.eyJjb3VudHJ5X2NvZGUiOiJCUiIsImRvbWFpbiI6ImxpdmUtYmVyLXNwLTE1LTA1LnZpZGVvLmdsb2JvLmNvbSIsImV4cCI6MTc5Njg3MzM3MiwiaWF0IjoxNzk2ODUxNzcyLCJpc3MiOiJwbGF5YmFjay1hcGktcHJvZC1nY3AiLCJvd25lciI6IjIwOTE3MWExLTVkMGQtNDE4NS04NTlhLTQ0NWFhZDc3N2UzNCIsInBhdGgiOiIvbGl2ZS9mKGk9MikvZ2xvYm8tc3AxL3BsYXlsaXN0Lm0zdTgifQ.ZLOiajTPd6oXeuFwBQD3-6wghZaU_8KLkq10rGr1F_xsNyCEbYz0lgBp_qXb0Eyt8czxe9t828_RkXcJIGB13nPRakc-hhmeBnG2PKrRDB10tVkPHsyrpI2C7P0SLGSy9ZgK2PV4Ts4ZwPu7Tsdjw63uEG636d2gjKiBW0H-EifmHJAwKU0X82RWjhZ8cIuhnFCexn_wMYMBGZnPImEEvH3kJxrPdT5OK9e-EDyfLp-_oHtN2OPAq6A0LRAVexlAaAjiR6M5_3balzhNn7mm3PH4POGYVT860co3oulRrZWJTC5DlBEvQ4H1Thnq50WyEoc60p6fKTZndMiy-n8OwQ/live/f(i=2)/globo-sp1/playlist.m3u8?originpath=/linear/hls/pa/event/7FmqayJxQeWEBgUKPF41iQ/stream/8c77f110-9edd-4d56-8a99-e0dae5aed759:SCL2/variant/948a9488ed38e10847b10db21d35752d/bandwidth/6577000.m3u8
 #EXTINF:-1 tvg-name="REDE GOSPEL" group-title="TV",REDE GOSPEL
 https://cdn.jmvstream.com/w/LVW-8719/LVW8719_AcLVAxWy5J/playlist.m3u8
 #EXTINF:-1 tvg-name="Rede Impacto Gospel TV ao vivo grátis online | KE TV" group-title="TV",Rede Impacto Gospel TV ao vivo grátis online | KE TV

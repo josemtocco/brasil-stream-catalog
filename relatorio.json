@@ -1,8 +1,8 @@
 {
   "status": "updated",
-  "discovered": 337,
-  "valid": 301,
-  "published": 527,
+  "discovered": 336,
+  "valid": 300,
+  "published": 529,
   "sources": [
     {
       "source": "AM Canais",
@@ -38,7 +38,7 @@
       "source": "TVAOVIVO.VIP",
       "pages_scanned": 150,
       "channel_candidates": 164,
-      "records": 5
+      "records": 4
     },
     {
       "source": "FotoDicas TV",
@@ -49,7 +49,7 @@
     {
       "source": "IPGO Web TV",
       "pages_scanned": 160,
-      "channel_candidates": 416,
+      "channel_candidates": 417,
       "records": 174
     },
     {
