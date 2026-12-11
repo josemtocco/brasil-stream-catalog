@@ -1,8 +1,8 @@
 {
   "status": "updated",
-  "discovered": 312,
-  "valid": 274,
-  "published": 529,
+  "discovered": 313,
+  "valid": 276,
+  "published": 530,
   "sources": [
     {
       "source": "AM Canais",
@@ -37,7 +37,7 @@
     {
       "source": "TVAOVIVO.VIP",
       "pages_scanned": 150,
-      "channel_candidates": 164,
+      "channel_candidates": 183,
       "records": 5
     },
     {
@@ -50,7 +50,7 @@
       "source": "IPGO Web TV",
       "pages_scanned": 160,
       "channel_candidates": 417,
-      "records": 174
+      "records": 175
     },
     {
       "source": "MultiRádio",

@@ -3148,7 +3148,7 @@
     "category": "TV",
     "source": "TVAOVIVO.VIP",
     "page": "https://www.tvaovivo.vip/canal/cnn-brasil-youtube",
-    "stream": "https://www.youtube.com/watch?v=tiZJ70-xZ68",
+    "stream": "https://www.youtube.com/watch?v=K3OcL0HpmrI",
     "stream_type": "youtube"
   },
   {
@@ -4229,6 +4229,14 @@
     "source": "MultiRádio",
     "page": "https://multiradio.com.br/webtv/la-tv",
     "stream": "https://video11.logicahost.com.br/latv/latv/playlist.m3u8",
+    "stream_type": "hls/mpd"
+  },
+  {
+    "name": "TV MINUANO",
+    "category": "TV",
+    "source": "IPGO Web TV",
+    "page": "https://ipgotv.net.br/tv/tvext/tv-minuano",
+    "stream": "https://tv02.zas.media:1936/minuano/minuano/chunks.m3u8",
     "stream_type": "hls/mpd"
   }
 ]
