@@ -1,8 +1,8 @@
 {
   "status": "updated",
-  "discovered": 139,
-  "valid": 133,
-  "published": 530,
+  "discovered": 336,
+  "valid": 299,
+  "published": 531,
   "sources": [
     {
       "source": "AM Canais",
@@ -48,15 +48,15 @@
     },
     {
       "source": "IPGO Web TV",
-      "pages_scanned": 1,
-      "channel_candidates": 0,
-      "records": 0
+      "pages_scanned": 160,
+      "channel_candidates": 412,
+      "records": 172
     },
     {
       "source": "MultiRádio",
-      "pages_scanned": 1,
-      "channel_candidates": 0,
-      "records": 0
+      "pages_scanned": 100,
+      "channel_candidates": 74,
+      "records": 25
     },
     {
       "source": "Televisão.TV",

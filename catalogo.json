@@ -3052,7 +3052,7 @@
     "category": "TV",
     "source": "KE TV",
     "page": "https://www.ketv.com.br/canal/rede-globo",
-    "stream": "https://live-ber-sp-15-05.video.globo.com/j/eyJhbGciOiJSUzUxMiIsImtpZCI6IjEiLCJ0eXAiOiJKV1QifQ.eyJjb3VudHJ5X2NvZGUiOiJCUiIsImRvbWFpbiI6ImxpdmUtYmVyLXNwLTE1LTA1LnZpZGVvLmdsb2JvLmNvbSIsImV4cCI6MTc5Njg3MzM3MiwiaWF0IjoxNzk2ODUxNzcyLCJpc3MiOiJwbGF5YmFjay1hcGktcHJvZC1nY3AiLCJvd25lciI6IjIwOTE3MWExLTVkMGQtNDE4NS04NTlhLTQ0NWFhZDc3N2UzNCIsInBhdGgiOiIvbGl2ZS9mKGk9MikvZ2xvYm8tc3AxL3BsYXlsaXN0Lm0zdTgifQ.ZLOiajTPd6oXeuFwBQD3-6wghZaU_8KLkq10rGr1F_xsNyCEbYz0lgBp_qXb0Eyt8czxe9t828_RkXcJIGB13nPRakc-hhmeBnG2PKrRDB10tVkPHsyrpI2C7P0SLGSy9ZgK2PV4Ts4ZwPu7Tsdjw63uEG636d2gjKiBW0H-EifmHJAwKU0X82RWjhZ8cIuhnFCexn_wMYMBGZnPImEEvH3kJxrPdT5OK9e-EDyfLp-_oHtN2OPAq6A0LRAVexlAaAjiR6M5_3balzhNn7mm3PH4POGYVT860co3oulRrZWJTC5DlBEvQ4H1Thnq50WyEoc60p6fKTZndMiy-n8OwQ/live/f(i=2)/globo-sp1/playlist.m3u8?originpath=/linear/hls/pa/event/7FmqayJxQeWEBgUKPF41iQ/stream/8c77f110-9edd-4d56-8a99-e0dae5aed759:SCL2/variant/948a9488ed38e10847b10db21d35752d/bandwidth/6577000.m3u8",
+    "stream": "https://live-ber-sp-05-02.video.globo.com/j/eyJhbGciOiJSUzUxMiIsImtpZCI6IjEiLCJ0eXAiOiJKV1QifQ.eyJjb3VudHJ5X2NvZGUiOiJCUiIsImRvbWFpbiI6ImxpdmUtYmVyLXNwLTA1LTAyLnZpZGVvLmdsb2JvLmNvbSIsImV4cCI6MTc5NzExMzIzNCwiaWF0IjoxNzk3MDkxNjM0LCJpc3MiOiJwbGF5YmFjay1hcGktcHJvZC1nY3AiLCJvd25lciI6IjIwOTE3MWExLTVkMGQtNDE4NS04NTlhLTQ0NWFhZDc3N2UzNCIsInBhdGgiOiIvbGl2ZS9mKGk9MikvZ2xvYm8tc3AxL3BsYXlsaXN0Lm0zdTgifQ.un2Lk02aMltUmbLSFlBLHZosByQq6XBMOgb4pGtX9zN2K_GiJMsDJHVaOt2HQ3E2kRDNfV9yV2dkZwylLxrjfNMDtnLFAHRgE1cf5455R_vyATp6nh4m14AqGzt1E9ppngsaqLiJWI7lqdZSYTcERNeKaM2qcywo4zkzpdpog8dprXyPML-GysmBk25yEFRs9f5Fah9DGPcAoi6vL7lkEC9MdgALbOQ2-WjvgDKOasWno-tK48Epp9LA-18mvnAHQx6_6YNrdjeNcY1aRFcd5t9k04zTm09zJFfNfTBXUIhaXbDImwDFQlIfnAb-Fe_Yp73vy5_4TMcsbgPV9Tf2Eg/live/f(i=2)/globo-sp1/playlist.m3u8?originpath=/linear/hls/pa/event/7FmqayJxQeWEBgUKPF41iQ/stream/804a7a1d-3cc4-4c9a-abbe-b307018f93de:SCL2/variant/948a9488ed38e10847b10db21d35752d/bandwidth/6577000.m3u8",
     "stream_type": "hls/mpd"
   },
   {
@@ -3148,7 +3148,7 @@
     "category": "TV",
     "source": "TVAOVIVO.VIP",
     "page": "https://www.tvaovivo.vip/canal/cnn-brasil-youtube",
-    "stream": "https://www.youtube.com/watch?v=sVlPvrXuDaQ",
+    "stream": "https://www.youtube.com/watch?v=rosPlibq2tM",
     "stream_type": "youtube"
   },
   {
@@ -4237,6 +4237,14 @@
     "source": "IPGO Web TV",
     "page": "https://ipgotv.net.br/tv/tvext/tv-minuano",
     "stream": "https://tv02.zas.media:1936/minuano/minuano/chunks.m3u8",
+    "stream_type": "hls/mpd"
+  },
+  {
+    "name": "Lucas TV ao vivo grátis online | KE TV",
+    "category": "TV",
+    "source": "KE TV",
+    "page": "https://www.ketv.com.br/canal/lucas-tv",
+    "stream": "https://stmv1.srvif.com/lucastv/lucastv/playlist.m3u8",
     "stream_type": "hls/mpd"
   }
 ]
