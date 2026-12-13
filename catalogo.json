@@ -964,7 +964,7 @@
     "category": "TV",
     "source": "KE TV",
     "page": "https://www.ketv.com.br/canal/tvi-reality",
-    "stream": "https://video-auth7.iol.pt/live_tvi_reality/live_tvi_reality/edge_servers/tvireality-720_passthrough/chunks.m3u8?nimblesessionid=501055942&wmsAuthSign=c2VydmVyX3RpbWU9MTIvNi8yMDI2IDM6NjoxNiBQTSZoYXNoX3ZhbHVlPUF6THV5SGNvTFFtVFlEMTN1WXI5MGc9PSZ2YWxpZG1pbnV0ZXM9MTQ0MCZpZD1hNTUxNjBiNy0zZmNkLTRkYTAtODAwZi1mOWY3N2NlYTE4ZTI=",
+    "stream": "https://video-auth1.iol.pt/live_tvi_reality/live_tvi_reality/edge_servers/tvireality-720_passthrough/chunks.m3u8?nimblesessionid=1760220487&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTMvMjAyNiAzOjc6NTggUE0maGFzaF92YWx1ZT1rVGZTZndaQUhuN3JKMWkwV0xMbEp3PT0mdmFsaWRtaW51dGVzPTE0NDAmaWQ9ZTA4Yjk0YWUtZjA2Yi00OWFjLTk2ODktMGMyZGM4YzY1MWU1",
     "stream_type": "hls/mpd"
   },
   {
@@ -972,7 +972,7 @@
     "category": "TV",
     "source": "KE TV",
     "page": "https://www.ketv.com.br/canal/tvi-ficcao",
-    "stream": "https://video-auth7.iol.pt/live_tvi_ficcao/live_tvi_ficcao/edge_servers/tvificcao-720p/chunks.m3u8?nimblesessionid=501058968&wmsAuthSign=c2VydmVyX3RpbWU9MTIvNi8yMDI2IDM6NjoxNiBQTSZoYXNoX3ZhbHVlPUF6THV5SGNvTFFtVFlEMTN1WXI5MGc9PSZ2YWxpZG1pbnV0ZXM9MTQ0MCZpZD1hNTUxNjBiNy0zZmNkLTRkYTAtODAwZi1mOWY3N2NlYTE4ZTI=",
+    "stream": "https://video-auth1.iol.pt/live_tvi_ficcao/live_tvi_ficcao/edge_servers/tvificcao-720p/chunks.m3u8?nimblesessionid=1760223639&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTMvMjAyNiAzOjc6NTggUE0maGFzaF92YWx1ZT1rVGZTZndaQUhuN3JKMWkwV0xMbEp3PT0mdmFsaWRtaW51dGVzPTE0NDAmaWQ9ZTA4Yjk0YWUtZjA2Yi00OWFjLTk2ODktMGMyZGM4YzY1MWU1",
     "stream_type": "hls/mpd"
   },
   {
@@ -1068,7 +1068,7 @@
     "category": "TV",
     "source": "KE TV",
     "page": "https://www.ketv.com.br/canal/tvi-internacional-ao-vivo-portugal-para-o-mundo",
-    "stream": "https://video-auth7.iol.pt/live_tvi_internacional/live_tvi_internacional/edge_servers/tviinternacional-720p/chunks.m3u8?nimblesessionid=501054932&wmsAuthSign=c2VydmVyX3RpbWU9MTIvNi8yMDI2IDM6NjoxNiBQTSZoYXNoX3ZhbHVlPUF6THV5SGNvTFFtVFlEMTN1WXI5MGc9PSZ2YWxpZG1pbnV0ZXM9MTQ0MCZpZD1hNTUxNjBiNy0zZmNkLTRkYTAtODAwZi1mOWY3N2NlYTE4ZTI=",
+    "stream": "https://video-auth1.iol.pt/live_tvi_internacional/live_tvi_internacional/edge_servers/tviinternacional-720p/chunks.m3u8?nimblesessionid=1760226242&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTMvMjAyNiAzOjc6NTggUE0maGFzaF92YWx1ZT1rVGZTZndaQUhuN3JKMWkwV0xMbEp3PT0mdmFsaWRtaW51dGVzPTE0NDAmaWQ9ZTA4Yjk0YWUtZjA2Yi00OWFjLTk2ODktMGMyZGM4YzY1MWU1",
     "stream_type": "hls/mpd"
   },
   {
@@ -3052,7 +3052,7 @@
     "category": "TV",
     "source": "KE TV",
     "page": "https://www.ketv.com.br/canal/rede-globo",
-    "stream": "https://live-ber-sp-05-02.video.globo.com/j/eyJhbGciOiJSUzUxMiIsImtpZCI6IjEiLCJ0eXAiOiJKV1QifQ.eyJjb3VudHJ5X2NvZGUiOiJCUiIsImRvbWFpbiI6ImxpdmUtYmVyLXNwLTA1LTAyLnZpZGVvLmdsb2JvLmNvbSIsImV4cCI6MTc5NzExMzIzNCwiaWF0IjoxNzk3MDkxNjM0LCJpc3MiOiJwbGF5YmFjay1hcGktcHJvZC1nY3AiLCJvd25lciI6IjIwOTE3MWExLTVkMGQtNDE4NS04NTlhLTQ0NWFhZDc3N2UzNCIsInBhdGgiOiIvbGl2ZS9mKGk9MikvZ2xvYm8tc3AxL3BsYXlsaXN0Lm0zdTgifQ.un2Lk02aMltUmbLSFlBLHZosByQq6XBMOgb4pGtX9zN2K_GiJMsDJHVaOt2HQ3E2kRDNfV9yV2dkZwylLxrjfNMDtnLFAHRgE1cf5455R_vyATp6nh4m14AqGzt1E9ppngsaqLiJWI7lqdZSYTcERNeKaM2qcywo4zkzpdpog8dprXyPML-GysmBk25yEFRs9f5Fah9DGPcAoi6vL7lkEC9MdgALbOQ2-WjvgDKOasWno-tK48Epp9LA-18mvnAHQx6_6YNrdjeNcY1aRFcd5t9k04zTm09zJFfNfTBXUIhaXbDImwDFQlIfnAb-Fe_Yp73vy5_4TMcsbgPV9Tf2Eg/live/f(i=2)/globo-sp1/playlist.m3u8?originpath=/linear/hls/pa/event/7FmqayJxQeWEBgUKPF41iQ/stream/804a7a1d-3cc4-4c9a-abbe-b307018f93de:SCL2/variant/948a9488ed38e10847b10db21d35752d/bandwidth/6577000.m3u8",
+    "stream": "https://live-ber-sp-06-02.video.globo.com/j/eyJhbGciOiJSUzUxMiIsImtpZCI6IjEiLCJ0eXAiOiJKV1QifQ.eyJjb3VudHJ5X2NvZGUiOiJCUiIsImRvbWFpbiI6ImxpdmUtYmVyLXNwLTA2LTAyLnZpZGVvLmdsb2JvLmNvbSIsImV4cCI6MTc5NzIwNTUyNSwiaWF0IjoxNzk3MTgzOTI1LCJpc3MiOiJwbGF5YmFjay1hcGktcHJvZC1nY3AiLCJvd25lciI6IjIwOTE3MWExLTVkMGQtNDE4NS04NTlhLTQ0NWFhZDc3N2UzNCIsInBhdGgiOiIvbGl2ZS9mKGk9MikvZ2xvYm8tc3AxL3BsYXlsaXN0Lm0zdTgifQ.t1TSTdiHJKqOUv5A9rr912F4H6qzM3b9ZxtpYcT2UbG__KXxM7C2Zq42NyTW35lmhsgkpWgYGlVDi4meegMWab1XTVarqtRLEzejbHlgZZVzkMl09_DLM9zWWjNQmfMgQ5vcPR2ovNj3bQr1LZbtydRzXkz5R8GyJweC4xmE5to22sR6SM0EpV0RnXtDRqCxD8xceX3aOM2FVDQi4RLWB7a_lWYbkWaeRziJwwLHCHTgoYTDA1-9RO4ESDPbg_1RJECiB4Z9RXkovElawdvfeKr0zEXx-RKeY60iAGJCYS40OSzFThI578l_eIBB4dppHwstdygLOXpYuFy8E82YkQ/live/f(i=2)/globo-sp1/playlist.m3u8?originpath=/linear/hls/pa/event/7FmqayJxQeWEBgUKPF41iQ/stream/e1fbf7ac-e44f-4419-a746-fd875c38d765:SCL2/variant/948a9488ed38e10847b10db21d35752d/bandwidth/6577000.m3u8",
     "stream_type": "hls/mpd"
   },
   {
@@ -3828,7 +3828,7 @@
     "category": "TV",
     "source": "KE TV",
     "page": "https://www.ketv.com.br/canal/v-tvi",
-    "stream": "https://video-auth7.iol.pt/live_vmais/live_vmais/edge_servers/vmais-720p/chunks.m3u8?nimblesessionid=501057264&wmsAuthSign=c2VydmVyX3RpbWU9MTIvNi8yMDI2IDM6NjoxNiBQTSZoYXNoX3ZhbHVlPUF6THV5SGNvTFFtVFlEMTN1WXI5MGc9PSZ2YWxpZG1pbnV0ZXM9MTQ0MCZpZD1hNTUxNjBiNy0zZmNkLTRkYTAtODAwZi1mOWY3N2NlYTE4ZTI=",
+    "stream": "https://video-auth1.iol.pt/live_vmais/live_vmais/edge_servers/vmais-720p/chunks.m3u8?nimblesessionid=1760217125&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTMvMjAyNiAzOjc6NTggUE0maGFzaF92YWx1ZT1rVGZTZndaQUhuN3JKMWkwV0xMbEp3PT0mdmFsaWRtaW51dGVzPTE0NDAmaWQ9ZTA4Yjk0YWUtZjA2Yi00OWFjLTk2ODktMGMyZGM4YzY1MWU1",
     "stream_type": "hls/mpd"
   },
   {
