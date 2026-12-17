@@ -3148,7 +3148,7 @@
     "category": "TV",
     "source": "TVAOVIVO.VIP",
     "page": "https://www.tvaovivo.vip/canal/cnn-brasil-youtube",
-    "stream": "https://www.youtube.com/watch?v=oI-EuNSAIUQ",
+    "stream": "https://www.youtube.com/watch?v=-nsoYIRRhcY",
     "stream_type": "youtube"
   },
   {
@@ -4253,6 +4253,22 @@
     "source": "MultiRádio",
     "page": "https://multiradio.com.br/webtv/gol-maxx-tv",
     "stream": "https://stmv3.srvsh.com.br/danielsantos1104/danielsantos1104/chunklist_w1777897498.m3u8",
+    "stream_type": "hls/mpd"
+  },
+  {
+    "name": "Tubarões de Gelo",
+    "category": "TV",
+    "source": "IPGO Web TV",
+    "page": "https://ipgotv.net.br/videostream/tv/aventura/",
+    "stream": "https://cdnapisec.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_kvvh2v33/format/applehttp/protocol/https/flavorIds/1_6eo0s25x/pt.m3u8",
+    "stream_type": "hls/mpd"
+  },
+  {
+    "name": "Drone Wars",
+    "category": "TV",
+    "source": "IPGO Web TV",
+    "page": "https://ipgotv.net.br/videostream/tv/sci-fi-fantasia/",
+    "stream": "https://cdnapisec.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_wil9ede1/format/applehttp/protocol/https/flavorIds/1_zj61cxzo/pt.m3u8",
     "stream_type": "hls/mpd"
   }
 ]
