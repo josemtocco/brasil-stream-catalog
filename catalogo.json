@@ -3148,7 +3148,7 @@
     "category": "TV",
     "source": "TVAOVIVO.VIP",
     "page": "https://www.tvaovivo.vip/canal/cnn-brasil-youtube",
-    "stream": "https://www.youtube.com/watch?v=x2hD4jHXbWU",
+    "stream": "https://www.youtube.com/watch?v=oI-EuNSAIUQ",
     "stream_type": "youtube"
   },
   {
@@ -4245,6 +4245,14 @@
     "source": "KE TV",
     "page": "https://www.ketv.com.br/canal/lucas-tv",
     "stream": "https://stmv1.srvif.com/lucastv/lucastv/playlist.m3u8",
+    "stream_type": "hls/mpd"
+  },
+  {
+    "name": "Gol Maxx tv — MultiRádio Web TV",
+    "category": "TV",
+    "source": "MultiRádio",
+    "page": "https://multiradio.com.br/webtv/gol-maxx-tv",
+    "stream": "https://stmv3.srvsh.com.br/danielsantos1104/danielsantos1104/chunklist_w1777897498.m3u8",
     "stream_type": "hls/mpd"
   }
 ]

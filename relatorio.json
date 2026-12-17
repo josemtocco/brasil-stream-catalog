@@ -1,8 +1,8 @@
 {
   "status": "updated",
-  "discovered": 10,
-  "valid": 9,
-  "published": 531,
+  "discovered": 36,
+  "valid": 35,
+  "published": 532,
   "sources": [
     {
       "source": "AM Canais",
@@ -14,7 +14,7 @@
       "source": "KE TV",
       "pages_scanned": 13,
       "channel_candidates": 500,
-      "records": 3
+      "records": 4
     },
     {
       "source": "CXTV",
@@ -37,7 +37,7 @@
     {
       "source": "TVAOVIVO.VIP",
       "pages_scanned": 150,
-      "channel_candidates": 164,
+      "channel_candidates": 168,
       "records": 6
     },
     {
@@ -54,9 +54,9 @@
     },
     {
       "source": "MultiRádio",
-      "pages_scanned": 1,
-      "channel_candidates": 0,
-      "records": 0
+      "pages_scanned": 100,
+      "channel_candidates": 74,
+      "records": 25
     },
     {
       "source": "Televisão.TV",
