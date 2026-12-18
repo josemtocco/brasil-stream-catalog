@@ -3148,7 +3148,7 @@
     "category": "TV",
     "source": "TVAOVIVO.VIP",
     "page": "https://www.tvaovivo.vip/canal/cnn-brasil-youtube",
-    "stream": "https://www.youtube.com/watch?v=NWaVI2SQuiI",
+    "stream": "https://www.youtube.com/watch?v=x5sHqtzavkU",
     "stream_type": "youtube"
   },
   {
@@ -4269,6 +4269,22 @@
     "source": "IPGO Web TV",
     "page": "https://ipgotv.net.br/videostream/tv/sci-fi-fantasia/",
     "stream": "https://cdnapisec.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_wil9ede1/format/applehttp/protocol/https/flavorIds/1_zj61cxzo/pt.m3u8",
+    "stream_type": "hls/mpd"
+  },
+  {
+    "name": "El Dorado: Em Busca do Templo Perdido",
+    "category": "TV",
+    "source": "IPGO Web TV",
+    "page": "https://ipgotv.net.br/videostream/tv/aventura/",
+    "stream": "https://cdnapisec.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_his51uhv/format/applehttp/protocol/https/flavorIds/1_jrrgagvk/pt.m3u8",
+    "stream_type": "hls/mpd"
+  },
+  {
+    "name": "Prisioneiro Espacial - A Sentença Final",
+    "category": "TV",
+    "source": "IPGO Web TV",
+    "page": "https://ipgotv.net.br/videostream/tv/sci-fi-fantasia/",
+    "stream": "https://cdnapisec.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_etxrmn6z/format/applehttp/protocol/https/flavorIds/1_inn2auzx/pt.m3u8",
     "stream_type": "hls/mpd"
   }
 ]
