@@ -1,7 +1,7 @@
 {
   "status": "updated",
   "discovered": 35,
-  "valid": 34,
+  "valid": 32,
   "published": 536,
   "sources": [
     {
@@ -61,7 +61,7 @@
     {
       "source": "Televisão.TV",
       "pages_scanned": 260,
-      "channel_candidates": 470,
+      "channel_candidates": 482,
       "records": 1
     }
   ]
