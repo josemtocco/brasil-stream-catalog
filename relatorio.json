@@ -1,7 +1,7 @@
 {
   "status": "updated",
-  "discovered": 12,
-  "valid": 11,
+  "discovered": 208,
+  "valid": 174,
   "published": 536,
   "sources": [
     {
@@ -12,7 +12,7 @@
     },
     {
       "source": "KE TV",
-      "pages_scanned": 13,
+      "pages_scanned": 12,
       "channel_candidates": 500,
       "records": 3
     },
@@ -38,7 +38,7 @@
       "source": "TVAOVIVO.VIP",
       "pages_scanned": 150,
       "channel_candidates": 183,
-      "records": 7
+      "records": 6
     },
     {
       "source": "FotoDicas TV",
@@ -48,15 +48,15 @@
     },
     {
       "source": "IPGO Web TV",
-      "pages_scanned": 1,
-      "channel_candidates": 0,
-      "records": 0
+      "pages_scanned": 160,
+      "channel_candidates": 422,
+      "records": 173
     },
     {
       "source": "MultiRádio",
       "pages_scanned": 100,
-      "channel_candidates": 25,
-      "records": 1
+      "channel_candidates": 74,
+      "records": 25
     },
     {
       "source": "Televisão.TV",
