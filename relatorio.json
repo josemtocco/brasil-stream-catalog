@@ -1,8 +1,8 @@
 {
   "status": "updated",
-  "discovered": 208,
-  "valid": 174,
-  "published": 536,
+  "discovered": 209,
+  "valid": 175,
+  "published": 537,
   "sources": [
     {
       "source": "AM Canais",
@@ -14,7 +14,7 @@
       "source": "KE TV",
       "pages_scanned": 12,
       "channel_candidates": 500,
-      "records": 3
+      "records": 4
     },
     {
       "source": "CXTV",
@@ -37,7 +37,7 @@
     {
       "source": "TVAOVIVO.VIP",
       "pages_scanned": 150,
-      "channel_candidates": 183,
+      "channel_candidates": 184,
       "records": 6
     },
     {

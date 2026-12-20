@@ -3148,7 +3148,7 @@
     "category": "TV",
     "source": "TVAOVIVO.VIP",
     "page": "https://www.tvaovivo.vip/canal/cnn-brasil-youtube",
-    "stream": "https://www.youtube.com/watch?v=qa9ecVrSMB4",
+    "stream": "https://www.youtube.com/watch?v=LT4Zc6tT3zE",
     "stream_type": "youtube"
   },
   {
@@ -4285,6 +4285,14 @@
     "source": "IPGO Web TV",
     "page": "https://ipgotv.net.br/videostream/tv/sci-fi-fantasia/",
     "stream": "https://cdnapisec.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_etxrmn6z/format/applehttp/protocol/https/flavorIds/1_inn2auzx/pt.m3u8",
+    "stream_type": "hls/mpd"
+  },
+  {
+    "name": "Meteoro: O Futuro Está em Jogo",
+    "category": "TV",
+    "source": "IPGO Web TV",
+    "page": "https://ipgotv.net.br/videostream/tv/sci-fi-fantasia/",
+    "stream": "https://cdnapisec.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_fz2ct0sz/format/applehttp/protocol/https/flavorIds/1_5v3xkwdm/pt.m3u8",
     "stream_type": "hls/mpd"
   }
 ]
