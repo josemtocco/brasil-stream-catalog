@@ -3148,7 +3148,7 @@
     "category": "TV",
     "source": "TVAOVIVO.VIP",
     "page": "https://www.tvaovivo.vip/canal/cnn-brasil-youtube",
-    "stream": "https://www.youtube.com/watch?v=LT4Zc6tT3zE",
+    "stream": "https://www.youtube.com/watch?v=YoIhHRUO1nw",
     "stream_type": "youtube"
   },
   {
@@ -4294,5 +4294,13 @@
     "page": "https://ipgotv.net.br/videostream/tv/sci-fi-fantasia/",
     "stream": "https://cdnapisec.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_fz2ct0sz/format/applehttp/protocol/https/flavorIds/1_5v3xkwdm/pt.m3u8",
     "stream_type": "hls/mpd"
+  },
+  {
+    "name": "Sitemap.Xml",
+    "category": "TV",
+    "source": "Televisão.TV",
+    "page": "https://televisao.tv/sitemap.xml?part=videos",
+    "stream": "https://www.youtube.com/watch?v=VwWqQhXR1hY",
+    "stream_type": "youtube"
   }
 ]
