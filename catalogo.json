@@ -3148,7 +3148,7 @@
     "category": "TV",
     "source": "TVAOVIVO.VIP",
     "page": "https://www.tvaovivo.vip/canal/cnn-brasil-youtube",
-    "stream": "https://www.youtube.com/watch?v=dHBtzJ7auxc",
+    "stream": "https://www.youtube.com/watch?v=BGIRuM7dhC0",
     "stream_type": "youtube"
   },
   {
@@ -4302,5 +4302,13 @@
     "page": "https://televisao.tv/sitemap.xml?part=videos",
     "stream": "https://www.youtube.com/watch?v=VwWqQhXR1hY",
     "stream_type": "youtube"
+  },
+  {
+    "name": "A Invasão",
+    "category": "TV",
+    "source": "IPGO Web TV",
+    "page": "https://ipgotv.net.br/videostream/tv/sci-fi-fantasia/",
+    "stream": "https://cdnapisec.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_rbb84wi6/format/applehttp/protocol/https/flavorIds/1_53e6zz8h/pt.m3u8",
+    "stream_type": "hls/mpd"
   }
 ]

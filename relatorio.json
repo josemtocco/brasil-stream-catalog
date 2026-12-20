@@ -1,8 +1,8 @@
 {
   "status": "updated",
-  "discovered": 38,
-  "valid": 37,
-  "published": 538,
+  "discovered": 209,
+  "valid": 177,
+  "published": 539,
   "sources": [
     {
       "source": "AM Canais",
@@ -14,7 +14,7 @@
       "source": "KE TV",
       "pages_scanned": 5,
       "channel_candidates": 500,
-      "records": 4
+      "records": 3
     },
     {
       "source": "CXTV",
@@ -38,7 +38,7 @@
       "source": "TVAOVIVO.VIP",
       "pages_scanned": 150,
       "channel_candidates": 184,
-      "records": 7
+      "records": 6
     },
     {
       "source": "FotoDicas TV",
@@ -48,9 +48,9 @@
     },
     {
       "source": "IPGO Web TV",
-      "pages_scanned": 1,
-      "channel_candidates": 0,
-      "records": 0
+      "pages_scanned": 160,
+      "channel_candidates": 422,
+      "records": 173
     },
     {
       "source": "MultiRádio",
