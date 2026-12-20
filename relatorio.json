@@ -1,7 +1,7 @@
 {
   "status": "updated",
-  "discovered": 36,
-  "valid": 35,
+  "discovered": 38,
+  "valid": 37,
   "published": 538,
   "sources": [
     {
@@ -12,9 +12,9 @@
     },
     {
       "source": "KE TV",
-      "pages_scanned": 12,
+      "pages_scanned": 5,
       "channel_candidates": 500,
-      "records": 3
+      "records": 4
     },
     {
       "source": "CXTV",
@@ -38,7 +38,7 @@
       "source": "TVAOVIVO.VIP",
       "pages_scanned": 150,
       "channel_candidates": 184,
-      "records": 6
+      "records": 7
     },
     {
       "source": "FotoDicas TV",
