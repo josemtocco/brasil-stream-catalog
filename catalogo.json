@@ -204,7 +204,7 @@
     "category": "TV",
     "source": "MultiRádio",
     "page": "https://multiradio.com.br/webtvs.php",
-    "stream": "https://stmv3.liveplushd.com.br/mstvweb/mstvweb/playlist.m3u8",
+    "stream": "https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8",
     "stream_type": "hls/mpd"
   },
   {
@@ -212,7 +212,7 @@
     "category": "TV",
     "source": "MultiRádio",
     "page": "https://multiradio.com.br/webtv/mstv-play",
-    "stream": "https://stmv3.liveplushd.com.br/mstvweb/mstvweb/playlist.m3u8",
+    "stream": "https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8",
     "stream_type": "hls/mpd"
   },
   {
@@ -3148,7 +3148,7 @@
     "category": "TV",
     "source": "TVAOVIVO.VIP",
     "page": "https://www.tvaovivo.vip/canal/cnn-brasil-youtube",
-    "stream": "https://www.youtube.com/watch?v=aveBcBx9WlQ",
+    "stream": "https://www.youtube.com/watch?v=0gN3O9WGvfg",
     "stream_type": "youtube"
   },
   {
@@ -4309,6 +4309,14 @@
     "source": "IPGO Web TV",
     "page": "https://ipgotv.net.br/videostream/tv/sci-fi-fantasia/",
     "stream": "https://cdnapisec.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_rbb84wi6/format/applehttp/protocol/https/flavorIds/1_53e6zz8h/pt.m3u8",
+    "stream_type": "hls/mpd"
+  },
+  {
+    "name": "Em Busca Do Castelo Dourado",
+    "category": "TV",
+    "source": "IPGO Web TV",
+    "page": "https://ipgotv.net.br/videostream/tv/aventura/",
+    "stream": "https://cdnapisec.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_aye8jika/format/applehttp/protocol/https/flavorIds/1_k55n96q8/pt.m3u8",
     "stream_type": "hls/mpd"
   }
 ]
