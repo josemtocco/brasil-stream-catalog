@@ -1,7 +1,7 @@
 {
   "status": "updated",
-  "discovered": 209,
-  "valid": 177,
+  "discovered": 11,
+  "valid": 10,
   "published": 540,
   "sources": [
     {
@@ -48,15 +48,15 @@
     },
     {
       "source": "IPGO Web TV",
-      "pages_scanned": 160,
-      "channel_candidates": 413,
-      "records": 173
+      "pages_scanned": 1,
+      "channel_candidates": 0,
+      "records": 0
     },
     {
       "source": "MultiRádio",
-      "pages_scanned": 100,
-      "channel_candidates": 74,
-      "records": 25
+      "pages_scanned": 1,
+      "channel_candidates": 0,
+      "records": 0
     },
     {
       "source": "Televisão.TV",
