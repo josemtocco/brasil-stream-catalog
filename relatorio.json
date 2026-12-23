@@ -1,7 +1,7 @@
 {
   "status": "updated",
-  "discovered": 11,
-  "valid": 10,
+  "discovered": 37,
+  "valid": 34,
   "published": 540,
   "sources": [
     {
@@ -14,7 +14,7 @@
       "source": "KE TV",
       "pages_scanned": 5,
       "channel_candidates": 500,
-      "records": 3
+      "records": 4
     },
     {
       "source": "CXTV",
@@ -54,9 +54,9 @@
     },
     {
       "source": "MultiRádio",
-      "pages_scanned": 1,
-      "channel_candidates": 0,
-      "records": 0
+      "pages_scanned": 100,
+      "channel_candidates": 74,
+      "records": 25
     },
     {
       "source": "Televisão.TV",

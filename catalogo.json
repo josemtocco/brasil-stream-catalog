@@ -3096,12 +3096,12 @@
     "stream_type": "youtube"
   },
   {
-    "name": "Xsports ao vivo grátis online | KE TV",
+    "name": "XSports ao vivo grátis online | KE TV",
     "category": "TV",
     "source": "KE TV",
     "page": "https://www.ketv.com.br/canal/xsports",
-    "stream": "https://www.youtube.com/watch?v=Qx-kceuil5o",
-    "stream_type": "youtube"
+    "stream": "https://vipwaytvcdn.multtv.tv.br:5444/TVThathi_Band/720p/index.m3u8",
+    "stream_type": "hls/mpd"
   },
   {
     "name": "Metrópoles Esportes ao vivo grátis online | KE TV",
@@ -3148,7 +3148,7 @@
     "category": "TV",
     "source": "TVAOVIVO.VIP",
     "page": "https://www.tvaovivo.vip/canal/cnn-brasil-youtube",
-    "stream": "https://www.youtube.com/watch?v=63Rtkm_wauk",
+    "stream": "https://www.youtube.com/watch?v=SVAmGnj0vkk",
     "stream_type": "youtube"
   },
   {
