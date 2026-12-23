@@ -3148,7 +3148,7 @@
     "category": "TV",
     "source": "TVAOVIVO.VIP",
     "page": "https://www.tvaovivo.vip/canal/cnn-brasil-youtube",
-    "stream": "https://www.youtube.com/watch?v=SVAmGnj0vkk",
+    "stream": "https://www.youtube.com/watch?v=rh3JSroFBRg",
     "stream_type": "youtube"
   },
   {
@@ -4317,6 +4317,22 @@
     "source": "IPGO Web TV",
     "page": "https://ipgotv.net.br/videostream/tv/aventura/",
     "stream": "https://cdnapisec.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_aye8jika/format/applehttp/protocol/https/flavorIds/1_k55n96q8/pt.m3u8",
+    "stream_type": "hls/mpd"
+  },
+  {
+    "name": "Sinbad and the Minotaur",
+    "category": "TV",
+    "source": "IPGO Web TV",
+    "page": "https://ipgotv.net.br/videostream/tv/aventura/",
+    "stream": "https://cdnapisec.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_7jspyfki/format/applehttp/protocol/https/flavorIds/1_y3mfasd8/pt.m3u8",
+    "stream_type": "hls/mpd"
+  },
+  {
+    "name": "Tv Jovem — MultiRádio Web TV",
+    "category": "TV",
+    "source": "MultiRádio",
+    "page": "https://multiradio.com.br/webtv/tv-jovem",
+    "stream": "https://stmv3.srvsh.com.br/danielsantos1104/danielsantos1104/chunklist_w1777897498.m3u8",
     "stream_type": "hls/mpd"
   }
 ]
