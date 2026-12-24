@@ -1,8 +1,8 @@
 {
   "status": "updated",
-  "discovered": 210,
+  "discovered": 211,
   "valid": 178,
-  "published": 542,
+  "published": 543,
   "sources": [
     {
       "source": "AM Canais",
@@ -14,7 +14,7 @@
       "source": "KE TV",
       "pages_scanned": 5,
       "channel_candidates": 500,
-      "records": 4
+      "records": 5
     },
     {
       "source": "CXTV",
@@ -55,7 +55,7 @@
     {
       "source": "MultiRádio",
       "pages_scanned": 100,
-      "channel_candidates": 74,
+      "channel_candidates": 77,
       "records": 25
     },
     {
