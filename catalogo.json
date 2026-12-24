@@ -3148,7 +3148,7 @@
     "category": "TV",
     "source": "TVAOVIVO.VIP",
     "page": "https://www.tvaovivo.vip/canal/cnn-brasil-youtube",
-    "stream": "https://www.youtube.com/watch?v=NDoa61TUahA",
+    "stream": "https://www.youtube.com/watch?v=QNgdbGAxxMM",
     "stream_type": "youtube"
   },
   {
@@ -4341,6 +4341,14 @@
     "source": "KE TV",
     "page": "https://www.ketv.com.br/canal/tv-mais-marica-muito-mais-para-voce",
     "stream": "https://5cf4a2c2512a2.streamlock.net/tvmaismarica/tvmaismarica/chunklist_w1349570647.m3u8",
+    "stream_type": "hls/mpd"
+  },
+  {
+    "name": "12 Desastres",
+    "category": "TV",
+    "source": "IPGO Web TV",
+    "page": "https://ipgotv.net.br/videostream/tv/aventura/",
+    "stream": "https://cdnapisec.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_hb6y8koc/format/applehttp/protocol/https/flavorIds/1_jjjzsto4/pt.m3u8",
     "stream_type": "hls/mpd"
   }
 ]
