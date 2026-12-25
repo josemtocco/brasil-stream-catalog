@@ -1,7 +1,7 @@
 {
   "status": "updated",
-  "discovered": 209,
-  "valid": 177,
+  "discovered": 13,
+  "valid": 12,
   "published": 544,
   "sources": [
     {
@@ -14,7 +14,7 @@
       "source": "KE TV",
       "pages_scanned": 5,
       "channel_candidates": 500,
-      "records": 3
+      "records": 4
     },
     {
       "source": "CXTV",
@@ -48,20 +48,20 @@
     },
     {
       "source": "IPGO Web TV",
-      "pages_scanned": 160,
-      "channel_candidates": 413,
-      "records": 173
+      "pages_scanned": 1,
+      "channel_candidates": 0,
+      "records": 0
     },
     {
       "source": "MultiRádio",
       "pages_scanned": 100,
-      "channel_candidates": 77,
-      "records": 25
+      "channel_candidates": 25,
+      "records": 1
     },
     {
       "source": "Televisão.TV",
       "pages_scanned": 260,
-      "channel_candidates": 481,
+      "channel_candidates": 493,
       "records": 2
     }
   ]
