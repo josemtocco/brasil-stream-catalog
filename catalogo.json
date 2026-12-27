@@ -972,7 +972,7 @@
     "category": "TV",
     "source": "KE TV",
     "page": "https://www.ketv.com.br/canal/tvi-ficcao",
-    "stream": "https://video-auth1.iol.pt/live_tvi_ficcao/live_tvi_ficcao/edge_servers/tvificcao-720p/chunks.m3u8?nimblesessionid=1760223639&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTMvMjAyNiAzOjc6NTggUE0maGFzaF92YWx1ZT1rVGZTZndaQUhuN3JKMWkwV0xMbEp3PT0mdmFsaWRtaW51dGVzPTE0NDAmaWQ9ZTA4Yjk0YWUtZjA2Yi00OWFjLTk2ODktMGMyZGM4YzY1MWU1",
+    "stream": "https://video-auth1.iol.pt/live_tvi_ficcao/live_tvi_ficcao/edge_servers/tvificcao-720p/chunks.m3u8?nimblesessionid=42608489&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjYvMjAyNiAyOjU6NTMgUE0maGFzaF92YWx1ZT14SUdDNXFQcUF3MWFwZ1IyMnl0bDRBPT0mdmFsaWRtaW51dGVzPTE0NDAmaWQ9OTBlMWNkM2EtNjdiYi00OWYwLWFhY2ItNjdlZTIxYjFjZWY5",
     "stream_type": "hls/mpd"
   },
   {
@@ -3148,7 +3148,7 @@
     "category": "TV",
     "source": "TVAOVIVO.VIP",
     "page": "https://www.tvaovivo.vip/canal/cnn-brasil-youtube",
-    "stream": "https://www.youtube.com/watch?v=TJV2PFhSeHo",
+    "stream": "https://www.youtube.com/watch?v=x54EVBfIBuQ",
     "stream_type": "youtube"
   },
   {
