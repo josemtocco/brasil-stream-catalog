@@ -3148,7 +3148,7 @@
     "category": "TV",
     "source": "TVAOVIVO.VIP",
     "page": "https://www.tvaovivo.vip/canal/cnn-brasil-youtube",
-    "stream": "https://www.youtube.com/watch?v=oJqUDsamAy8",
+    "stream": "https://www.youtube.com/watch?v=kJztbxPgMho",
     "stream_type": "youtube"
   },
   {
@@ -4349,6 +4349,14 @@
     "source": "IPGO Web TV",
     "page": "https://ipgotv.net.br/videostream/tv/aventura/",
     "stream": "https://cdnapisec.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_hb6y8koc/format/applehttp/protocol/https/flavorIds/1_jjjzsto4/pt.m3u8",
+    "stream_type": "hls/mpd"
+  },
+  {
+    "name": "Hopkinsville: Os Duendes Alienígenas",
+    "category": "TV",
+    "source": "IPGO Web TV",
+    "page": "https://ipgotv.net.br/videostream/tv/sci-fi-fantasia/",
+    "stream": "https://cdnapisec.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_r7rlueef/format/applehttp/protocol/https/flavorIds/1_75loy5uj/pt.m3u8",
     "stream_type": "hls/mpd"
   }
 ]
