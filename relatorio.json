@@ -1,7 +1,7 @@
 {
   "status": "updated",
-  "discovered": 211,
-  "valid": 179,
+  "discovered": 210,
+  "valid": 178,
   "published": 545,
   "sources": [
     {
@@ -14,7 +14,7 @@
       "source": "KE TV",
       "pages_scanned": 5,
       "channel_candidates": 500,
-      "records": 5
+      "records": 4
     },
     {
       "source": "CXTV",
@@ -42,8 +42,8 @@
     },
     {
       "source": "FotoDicas TV",
-      "pages_scanned": 38,
-      "channel_candidates": 34,
+      "pages_scanned": 39,
+      "channel_candidates": 35,
       "records": 0
     },
     {
