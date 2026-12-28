@@ -1,8 +1,8 @@
 {
   "status": "updated",
-  "discovered": 209,
+  "discovered": 210,
   "valid": 177,
-  "published": 545,
+  "published": 546,
   "sources": [
     {
       "source": "AM Canais",
@@ -14,7 +14,7 @@
       "source": "KE TV",
       "pages_scanned": 5,
       "channel_candidates": 500,
-      "records": 3
+      "records": 4
     },
     {
       "source": "CXTV",
@@ -61,7 +61,7 @@
     {
       "source": "Televisão.TV",
       "pages_scanned": 260,
-      "channel_candidates": 490,
+      "channel_candidates": 493,
       "records": 2
     }
   ]

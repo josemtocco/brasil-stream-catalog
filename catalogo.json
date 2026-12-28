@@ -3148,7 +3148,7 @@
     "category": "TV",
     "source": "TVAOVIVO.VIP",
     "page": "https://www.tvaovivo.vip/canal/cnn-brasil-youtube",
-    "stream": "https://www.youtube.com/watch?v=YVW3vgwkdko",
+    "stream": "https://www.youtube.com/watch?v=6cXx6gHGEhA",
     "stream_type": "youtube"
   },
   {
@@ -4357,6 +4357,14 @@
     "source": "IPGO Web TV",
     "page": "https://ipgotv.net.br/videostream/tv/sci-fi-fantasia/",
     "stream": "https://cdnapisec.kaltura.com/p/513551/sp/51355100/playManifest/entryId/1_r7rlueef/format/applehttp/protocol/https/flavorIds/1_75loy5uj/pt.m3u8",
+    "stream_type": "hls/mpd"
+  },
+  {
+    "name": "Rádios Online ao Vivo Grátis | KE TV",
+    "category": "TV",
+    "source": "KE TV",
+    "page": "https://www.ketv.com.br/radios",
+    "stream": "https://liverdgaupoa.rbsdirect.com.br/primary/gaucha_rbs.sdp/chunklist_c35e8d2a-88c7-4752-b001-359bee0f7a00.m3u8",
     "stream_type": "hls/mpd"
   }
 ]
