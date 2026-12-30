@@ -1,7 +1,7 @@
 {
   "status": "updated",
-  "discovered": 209,
-  "valid": 176,
+  "discovered": 211,
+  "valid": 177,
   "published": 546,
   "sources": [
     {
@@ -14,7 +14,7 @@
       "source": "KE TV",
       "pages_scanned": 5,
       "channel_candidates": 500,
-      "records": 3
+      "records": 5
     },
     {
       "source": "CXTV",
