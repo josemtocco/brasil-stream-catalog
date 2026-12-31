@@ -3148,7 +3148,7 @@
     "category": "TV",
     "source": "TVAOVIVO.VIP",
     "page": "https://www.tvaovivo.vip/canal/cnn-brasil-youtube",
-    "stream": "https://www.youtube.com/watch?v=ozCnKM0KGBo",
+    "stream": "https://www.youtube.com/watch?v=uXaYmIeBn98",
     "stream_type": "youtube"
   },
   {
@@ -3860,8 +3860,8 @@
     "category": "TV",
     "source": "KE TV",
     "page": "https://www.ketv.com.br/canal/canal-eol",
-    "stream": "https://vipwaytvcdn.multtv.tv.br:5444/TVThathi_Band/720p/index.m3u8",
-    "stream_type": "hls/mpd"
+    "stream": "https://www.youtube.com/watch?v=Xm_rbBlzX70",
+    "stream_type": "youtube"
   },
   {
     "name": "Azteca Deportes Liga MX, Seleção Mexicana, boxe e NFL com a equipe esportiva da TV Azteca Ao vivo Esportes Futebol Espanhol ao vivo grátis online | KE TV",
@@ -4365,6 +4365,14 @@
     "source": "KE TV",
     "page": "https://www.ketv.com.br/radios",
     "stream": "https://liverdgaupoa.rbsdirect.com.br/primary/gaucha_rbs.sdp/chunklist_c35e8d2a-88c7-4752-b001-359bee0f7a00.m3u8",
+    "stream_type": "hls/mpd"
+  },
+  {
+    "name": "Web TV Calafate Gospel — MultiRádio Web TV",
+    "category": "TV",
+    "source": "MultiRádio",
+    "page": "https://multiradio.com.br/webtv/web-tv-calafate-gospel",
+    "stream": "https://stmv2.painelvideocast.com.br/6425/6425/playlist.m3u8",
     "stream_type": "hls/mpd"
   }
 ]
